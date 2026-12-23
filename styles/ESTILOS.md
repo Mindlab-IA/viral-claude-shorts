@@ -21,6 +21,14 @@
 
 La palabra del estilo se escribe en `FORMATO:` del guion y en la tarjeta, y todos la respetan hasta el final.
 
+## Los fotogramas de referencia (en todos los estilos)
+Cada estilo guarda fotogramas de sus videos de referencia, y Leo los mira **antes de diseñar**; Bruno los compara con el storyboard.
+- 2D, 2.5D y 3D: `kit-pro/referencias/`.
+- Los demás: la carpeta `referencias/` que está junto a su guía, por ejemplo `styles/monitos_bw/referencias/`.
+- Los que mande el usuario se guardan en su oficina, en `equipo/referencias/<estilo>/` (un fotograma cada 2 segundos). Son privados: no se suben a ningún lado.
+
+Sirven solo para el estilo (tamaños, colores, texto, luz, ritmo). Los de un estilo no se usan en otro.
+
 ## Para todos los estilos que no son 2D, 2.5D y 3D
 Se sigue la guía del estilo (columna «Dónde se aprende») y su apartado de abajo. Lo que digan ahí gana sobre las reglas de guion, voz, movimiento, capa pro, subtítulos, portada y colores de los manuales, que son para 2D, 2.5D y 3D.
 

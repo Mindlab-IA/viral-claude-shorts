@@ -42,6 +42,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 **Metáforas visuales:** las ideas sin cuerpo se vuelven algo que se ve (el cansancio es una mochila que pesa, el esfuerzo son raíces que crecen bajo tierra). Inventa las tuyas: nunca copies historias, personajes ni escenas de otros videos.
 
 ## Pasos
+0. **Mira los fotogramas** de `referencias/` (y los de `equipo/referencias/monitos/` si tu oficina los tiene) para clavar el acabado. Solo el estilo: nada de copiar escenas.
 1. Transcribe y analiza el audio como en cualquier video (`core/transcribe.py`, `core/analyze.ts`).
 2. **`plan.md`:** una tabla frase → acción → lugar → qué se ve. Decide el reparto (con su detalle), los lugares en orden, qué va punteado y qué regresa al final.
 3. **`scenes.json`:** `"style": "monitos_bw"`, `"fps": 30`, una escena por idea, `keys` en las palabras donde algo pasa, más `mood` y `sfx`. Valida con `node core/scenes.ts videos/<tema>`.
@@ -81,6 +82,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 - ¿Falta un objeto? Dibújalo en `visuals.ts` con `ln`, `circ`, `rr`, `poli` y `curva` (línea blanca de 4 a 6, relleno negro).
 
 ## Antes de entregar
+- [ ] Comparé el storyboard con los fotogramas de `referencias/`: tamaño de los monitos, espacio vacío, texto y luz se parecen.
 - [ ] Solo blanco, negro y gris; ningún subtítulo, marcador de colores ni tarjeta de la capa pro.
 - [ ] Los monitos hacen algo en cada frase y se entiende sin leer.
 - [ ] El texto se borra antes de cada viaje y nadie aparece de golpe.
