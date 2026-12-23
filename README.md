@@ -11,6 +11,7 @@ It's all code and it renders locally: no paid templates, no stock footage, nothi
 | [Flat 2D](styles/flat2d/USAGE.md) | [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML + SVG + GSAP) | flat, saturated vector: science, fun facts, explainers |
 | [3D](styles/3d/USAGE.md) | [HyperFrames](https://github.com/heygen-com/hyperframes) + [Three.js](https://threejs.org) | low-poly with textured heroes (fur, wood, soil): physics, machines, vehicles, animals, "how it works" with volume |
 | [2.5D cartoon](styles/2.5d_cartoon/USAGE.md) | the 3D engine + [postprocessing](https://github.com/pmndrs/postprocessing) | 2.5D: flat drawn characters in a painted 3D world, ink lines, day or golden hour, lens blur: stories with people (history, everyday situations, anecdotes) |
+| [Monitos minimalistas black & white](styles/monitos_bw/USAGE.md) | [HyperFrames](https://github.com/heygen-com/hyperframes) (canvas + GSAP), with the tools of Flat 2D | thin white figures on black in one continuous shot, almost no text: touching stories, simple explanations, advice told as a story. Guide in Spanish |
 
 More styles are coming.
 
@@ -108,8 +109,9 @@ core/            transcribe, analyze, world (world test), scenes (contract), sco
 styles/          flat2d/ — adapter, engine, theme, library, INSTALL.md, USAGE.md
                  3d/ — adapter, engine, theme, library (simple pieces), detail (textures, fur, shared set), INSTALL.md, USAGE.md
                  2.5d_cartoon/ — the 3D engine plus src/ (drawn characters, ink, lens blur, grade, painted world), INSTALL.md, USAGE.md
+                 monitos_bw/ — adapter, the pieces (monitos.ts), INSTALL.md, USAGE.md; it uses the tools installed in flat2d/
 videos/<topic>/  audio.wav, plan.md, world.ts, world3d.ts or world-cartoon.ts, world.json, world.png, scenes.json, visuals.ts, visuals3d.ts or visuals-cartoon.ts, storyboard.png, final.mp4, report.md
-                 blue-sky/, aviones/, detail-demo/ (simple + textured 3D, no voice) and cartoon-demo/ (cartoon, no voice) are the examples; hello/, hello-3d/ and hello-cartoon/ are the setups' test animations (made on your computer)
+                 blue-sky/, aviones/, detail-demo/ (simple + textured 3D, no voice), cartoon-demo/ (cartoon, no voice) and monitos-demo/ (monitos_bw, no voice) are the examples; hello/, hello-3d/ and hello-cartoon/ are the setups' test animations (made on your computer)
 prompts/         setup-flat2d.md, setup-3d.md, setup-2.5d_cartoon.md, production.md
 CLAUDE.md        what Claude reads in every chat here: a short request with an audio runs the whole production process
 ```

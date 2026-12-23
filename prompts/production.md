@@ -8,7 +8,7 @@ Open Claude Code in the `viral-claude-shorts` folder, copy the block below and, 
 Make an animated video with this repo's pipeline.
 
 - ✏️ **Audio:** `<path to your audio: wav, mp3 or m4a; you can drag the file in here>`. Pick a short topic name (lowercase, no spaces or accents), create `videos/<topic>/` and copy the audio there as `audio.<extension>`. If instead of audio there's a `videos/<topic>/script.json`, generate it with `node core/voice.ts videos/<topic>`: it comes out in ONE take so the intonation flows. If you write the script yourself, join the ideas with connectors ("verás", "pero", "así que", "por eso", "o sea"); without them it sounds choppy.
-- ✏️ **Style:** `flat2d`, `3d` or `2.5d_cartoon` (2.5D: flat drawn characters in a painted 3D world)
+- ✏️ **Style:** `flat2d`, `3d` or `2.5d_cartoon` (2.5D: flat drawn characters in a painted 3D world), or `monitos_bw` (thin white figures on black: it has no world file or titles, so follow the steps in `styles/monitos_bw/USAGE.md` for the plan, the scenes and the animation)
 - ✏️ **Assets (optional):** `<paths to logos or screenshots>`; copy them to `videos/<topic>/assets/`
 - ✏️ **What I want to get across:** `<the idea in one sentence>`
 - ✏️ **Notes (optional):** `<colors, tone, specific scenes, things to avoid>`
