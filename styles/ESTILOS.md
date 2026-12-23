@@ -1,0 +1,36 @@
+# Estilos de video
+
+> Esta es la lista de estilos de la oficina de agentes. Vive en `styles/ESTILOS.md` del motor y cada oficina tiene su copia en `equipo/estilos.md`; se actualiza con «actualiza mis estilos». Todos los agentes la leen antes de trabajar en un video. Las rutas `styles/…`, `videos/…` y `kit-pro/` son carpetas del motor. El **estilo de siempre** es el que eligió el usuario y está en `equipo/perfil.md`.
+
+| Estilo | Palabra en la tarjeta y en `FORMATO:` | Dónde se aprende | Ejemplo | Cómo se explica al usuario |
+|---|---|---|---|---|
+| **Videos animados en 2D, 2.5D y 3D** | `2D`, `2.5D` o `3D` | `kit-pro/`, con sus guías y referencias | los de `kit-pro/` | A color, con mucho movimiento y subtítulos. Los agentes escogen el formato D que mejor le quede a cada tema. |
+| **Monitos minimalistas black & white** | `Monitos` | `styles/monitos_bw/USAGE.md` | `videos/monitos-demo/` | Monitos blancos sobre fondo negro que actúan lo que cuenta la voz, casi sin texto. Para historias, reflexiones y explicaciones sencillas. |
+
+## Cómo se elige
+1. **Si el usuario no dice nada, el video va en su estilo de siempre:**
+   - «Videos animados en 2D, 2.5D y 3D»: se escoge el formato D que mejor le quede al tema (`2D`, `2.5D` o `3D`).
+   - Cualquier otro estilo: todos llevan la palabra de ese estilo.
+2. **Otro estilo se usa solo cuando el usuario lo pide** («este hazlo en monitos», «este en 3D»), y vale **solo para ese video**. El siguiente regresa al estilo de siempre.
+3. **El estilo de siempre cambia solo si lo dice claro** («cambia mi estilo a monitos», «desde hoy todos en monitos»). Quien reciba el mensaje cambia el renglón «Estilo de siempre» de `equipo/perfil.md` y se lo confirma. Si no queda claro si es un video o todos, pregúntale en una línea.
+4. **Ningún agente cambia de estilo por su cuenta.** Si un tema queda muy bien en otro estilo, se lo pueden sugerir en una línea, pero decide el usuario.
+5. **Nunca se mezclan dos estilos en un video**, ni sus reglas, referencias o piezas.
+6. **El estilo se decide desde el guion**, porque cada uno se narra distinto. Si manda un audio ya hecho, va en su estilo de siempre, a menos que diga otro («este va en monitos»).
+7. Si pide pasar a otro estilo un video ya animado, se anima de nuevo en ese estilo y se conserva el anterior.
+8. **Si pide un estilo que no está en la tabla,** dile que escriba «actualiza mis estilos», por si es nuevo. No lo inventes.
+
+La palabra del estilo se escribe en `FORMATO:` del guion y en la tarjeta, y todos la respetan hasta el final.
+
+## Para todos los estilos que no son 2D, 2.5D y 3D
+Se sigue la guía del estilo (columna «Dónde se aprende») y su apartado de abajo. Lo que digan ahí gana sobre las reglas de guion, voz, movimiento, capa pro, subtítulos, portada y colores de los manuales, que son para 2D, 2.5D y 3D.
+
+**Todo lo demás es igual:** datos comprobados, storyboard, sonido, revisión de Bruno, vista previa primero, render solo con la aprobación del usuario, y nunca se copian historias, escenas ni frases de otros videos.
+
+### `Monitos`
+- **Luna:** historia, explicación o lista con historia; frases tranquilas; para 60 segundos, de 170 a 190 palabras. Un objeto del principio regresa al final. Las ideas se piensan como **acciones** de los monitos, no como datos en pantalla.
+- **Nico:** etiquetas suaves (`[calm]`, `[warm]`, `[thoughtful]`, `[sad]`, `[curious]`). `[pause]` al cerrar cada idea en las historias; casi ninguna en las explicaciones.
+- **Leo:** `"style": "monitos_bw"` y los pasos de su guía. Tiene su propia vista previa (puerto 3006). Los pasos de render, sonido, storyboard y Bruno son los mismos de siempre.
+- **Bruno:** revisa con la lista «Antes de entregar» de esa guía. No pide `hud`, etiquetas, subtítulos, latigazos de cámara ni cambio de plano cada 2 o 3 s. Sí revisa los datos, que se entienda, que haya acción en cada frase, el sonido y el cierre.
+- **Sofi:** portada en negro, blanco y grises con un monito grande del propio video; la palabra resaltada va en blanco sobre negro o en una etiqueta blanca, sin amarillo.
+- **Cierre:** el «Envíaselo a…» va como un texto corto con `MN.etiqueta`, no como `cta`.
+- **Toño:** al comparar resultados, anota también el estilo.
