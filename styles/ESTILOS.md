@@ -4,7 +4,7 @@
 
 | Estilo | Palabra en la tarjeta y en `FORMATO:` | Dónde se aprende | Ejemplo | Cómo se explica al usuario |
 |---|---|---|---|---|
-| **Videos animados en 2D, 2.5D y 3D** | `2D`, `2.5D` o `3D` | `kit-pro/`, con sus guías y referencias | los de `kit-pro/` | A color, con mucho movimiento y subtítulos. Los agentes escogen el formato D que mejor le quede a cada tema. |
+| **Videos animados en 2D, 2.5D y 3D** | `2D`, `2.5D` o `3D` | `kit-pro/`, con sus guías y referencias, y `styles/formatos_d/USAGE.md` (personajes, color y looks; en eso gana) | los de `kit-pro/` | A color, con mucho movimiento y subtítulos. Los agentes escogen el formato D que mejor le quede a cada tema. |
 | **Monitos minimalistas black & white** | `Monitos` | `styles/monitos_bw/USAGE.md` | `videos/monitos-demo/` | Monitos blancos sobre fondo negro que actúan lo que cuenta la voz, con textos cortos. Para historias, reflexiones y explicaciones sencillas. |
 
 ## Cómo se elige
@@ -23,7 +23,7 @@ La palabra del estilo se escribe en `FORMATO:` del guion y en la tarjeta, y todo
 
 ## Los fotogramas de referencia (en todos los estilos)
 Cada estilo guarda fotogramas de sus videos de referencia, y Leo los mira **antes de diseñar**; Bruno los compara con el storyboard.
-- 2D, 2.5D y 3D: `kit-pro/referencias/`.
+- 2D, 2.5D y 3D: `kit-pro/referencias/`, y los looks de `styles/formatos_d/USAGE.md`.
 - Los demás: la carpeta `referencias/` que está junto a su guía, por ejemplo `styles/monitos_bw/referencias/`.
 - Los que mande el usuario se guardan en su oficina, en `equipo/referencias/<estilo>/` (un fotograma cada 2 segundos). Son privados: no se suben a ningún lado.
 
