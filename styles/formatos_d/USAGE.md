@@ -72,3 +72,13 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El fondo cambia con la hora:** azul de noche, claro al amanecer, rojo cuando algo está por acabarse.
 - **Pocos objetos que regresan:** tres o cuatro bien hechos bastan para un minuto si cada vez que vuelven ha cambiado algo.
 - **Cerrar el círculo:** la primera imagen regresa al final y termina la acción que empezó.
+- **El protagonista puede no ser una persona:** un animal o una cosa actúa lo que nos pasa a nosotros; se escoge por una palabra o una idea del guion.
+- **Actuar sin cara humana:** mirada, párpado, inclinar la cabeza, agacharse o dar la espalda bastan para que se entienda la emoción.
+- **Primer segundo con multitud:** muchos llenan la pantalla, se abren y dejan ver lo importante.
+- **Dibujar cómo se siente, no cómo es:** algo diminuto crece hasta llenar la escena con rayos y brillo, y luego vuelve a su tamaño real.
+- **Tamaños que no son reales:** un objeto de todos los días se vuelve tan grande como el escenario y el personaje vive junto a él.
+- **Fila de aciertos y fallos:** circulitos que se llenan o quedan vacíos en cada intento enseñan un patrón sin explicarlo.
+- **Mismo cuarto, otra luz:** para comparar dos casos se repite la escena y solo cambian el color y el resultado.
+- **Lo que se pone encima se puede caer:** cada cosa que nombra la voz se apila; cuando habla de perder, la torre se tambalea.
+- **La pantalla cambia de ánimo:** la misma ventana pasa de cálida y llena a oscura y vacía.
+- **Terminar con una decisión abierta:** la pregunta final se queda con el personaje dando la espalda a lo que quería, sin decir qué hará.
