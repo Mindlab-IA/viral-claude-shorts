@@ -51,3 +51,14 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Quitar el color para negar:** cuando la voz desmiente algo, la imagen se vuelve gris y se rompe.
 - **Medidor que se llena** con la acción hasta el punto exacto que dice la voz.
 - **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba.
+- **3D de día:** cielo azul, colores vivos y sombras suaves; el 3D no tiene que ser oscuro.
+- **Una maqueta completa:** un solo lugar en 3D donde vive toda la historia; la cámara vuela por él, de arriba a la calle y de la calle a un objeto.
+- **El objeto cuenta el dato:** la cantidad se ve en el tamaño de una pila, en el letrero o en la parte del objeto que se pinta, no solo en un número.
+- **Quitar y poner a la vista:** cuando la voz resta, las piezas salen volando una por una y cada una deja su renglón en la lista.
+- **Cifra con su etiqueta:** número grande que cuenta hasta su valor y abajo 2 a 4 palabras que dicen qué es; un color fijo para cada parte (lo tuyo, lo de otro, lo que se debe).
+- **Entrar por la puerta:** la cámara avanza hacia un edificio y al cruzar ya está adentro, con otra luz y otros colores.
+- **Primer plano con fondo desenfocado:** el objeto importante queda nítido adelante y el lugar se reconoce atrás.
+- **Símbolos físicos:** una cúpula que protege, un sello que cae, un bloque pesado que desaparece.
+- **El tiempo se ve:** la luz baja, sale el año y al volver el lugar ya cambió.
+- **Terminar como empezó, pero más grande:** la toma del inicio regresa y ahora uno son muchos.
+- **Sin personajes también funciona:** los objetos actúan la historia.
