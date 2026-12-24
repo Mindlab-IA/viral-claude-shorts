@@ -9,7 +9,9 @@
 globalThis.MN = (() => {
   const W = 1080, H = 1920, G = 1270, WH = '#fff', GR = '#8f8f8f', BK = '#000', GC = '#cfcfcf';
   const nuevo = (w = W, h = H) => { const k = document.createElement('canvas'); k.width = w; k.height = h; return k; };
-  const L = nuevo(), x = L.getContext('2d'), P = nuevo(W / 3, H / 3), pc = P.getContext('2d'), Q = nuevo(W / 3, H / 3), qc = Q.getContext('2d');
+  // E: en la vista previa se dibuja a la mitad (es más grande que la pantalla y así no se traba); en capturas y video final, siempre completo
+  const E = window.parent !== window && !navigator.webdriver && !/Headless/.test(navigator.userAgent) ? .5 : 1;
+  const L = nuevo(W * E, H * E), x = L.getContext('2d'), P = nuevo(W / 3, H / 3), pc = P.getContext('2d'), Q = nuevo(W / 3, H / 3), qc = Q.getContext('2d'), B = nuevo(W / 4, H / 4), bc = B.getContext('2d');
   // ---- tiempo y curvas
   const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, k) => a + (b - a) * k;
   const pr = (t, a, d) => cl((t - a) / d), sen = (k) => .5 - .5 * Math.cos(Math.PI * cl(k)), suave = (k) => k * k * k * (k * (6 * k - 15) + 10), sale = (k) => 1 - Math.pow(1 - cl(k), 3);
@@ -134,11 +136,12 @@ globalThis.MN = (() => {
   // ---- cámara: paradas [segundo en que arranca, duración, { x, y, z }]. x: 1080 = el lugar siguiente · y: + baja, - sube · z: acercamiento
   const camara = (l) => (t) => { let c = { x: 0, y: 0, z: 1 }; for (const [i, d, a] of l) { const q = suave(pr(t, i, d)); c = { x: mix(c.x, a.x ?? c.x, q), y: mix(c.y, a.y ?? c.y, q), z: mix(c.z, a.z ?? c.z, q) }; } return c; };
   const pol = Array.from({ length: 70 }, (_, i) => { const r = (n) => { const v = Math.sin(i * 127.1 + n * 311.7) * 43758.5453; return v - Math.floor(v); }; return [r(1) * W, r(2) * H, .7 + r(3) * 1.5, .1 + r(4) * .3, r(5) * 6]; });
-  const capa = (fn, c) => { x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.clearRect(0, 0, W, H); x.save(); x.translate(540, 1060); x.scale(c.z, c.z); x.translate(-540 - c.x, -1060 - c.y); fn(); x.restore(); };
-  const pega = (o, src, soft) => { o.filter = 'blur(11px)'; o.globalAlpha = .42; o.drawImage(src, 0, 0, W, H); o.filter = soft ? `blur(${soft}px)` : 'none'; o.globalAlpha = 1; o.drawImage(src, 0, 0, W, H); o.filter = 'none'; };
+  const capa = (fn, c) => { x.setTransform(E, 0, 0, E, 0, 0); x.globalAlpha = 1; x.clearRect(0, 0, W, H); x.save(); x.translate(540, 1060); x.scale(c.z, c.z); x.translate(-540 - c.x, -1060 - c.y); fn(); x.restore(); };
+  // el resplandor se desenfoca en chico (1/4) y se estira: se ve igual y cuesta mucho menos
+  const pega = (o, src, soft) => { bc.clearRect(0, 0, W / 4, H / 4); bc.filter = 'blur(2.75px)'; bc.drawImage(src, 0, 0, W / 4, H / 4); bc.filter = 'none'; o.globalAlpha = .42; o.drawImage(B, 0, 0, W, H); if (soft) o.filter = `blur(${soft * E}px)`; o.globalAlpha = 1; o.drawImage(src, 0, 0, W, H); o.filter = 'none'; };
   function cuadro(o, t, v) {
     const c = v.cam(t), a = v.cam(t - .02), b = v.cam(t + .02), vx = (b.x - a.x) / .04 * .014, vy = (b.y - a.y) / .04 * .014, vel = Math.hypot(vx, vy);
-    o.setTransform(1, 0, 0, 1, 0, 0); o.globalAlpha = 1; o.filter = 'none'; o.fillStyle = '#020202'; o.fillRect(0, 0, W, H);
+    o.setTransform(E, 0, 0, E, 0, 0); o.globalAlpha = 1; o.filter = 'none'; o.fillStyle = '#020202'; o.fillRect(0, 0, W, H);
     for (const [lx, ly = 1060, fz = 1] of v.luces) { const X = 540 + (lx - 540 - c.x) * c.z, Y = 1060 + (ly - 1060 - c.y) * c.z; if (X < -700 || X > W + 700) continue; const z = (.17 + .02 * Math.sin(t * 1.6)) * fz, g = o.createRadialGradient(X, Y, 10, X, Y, 520 * c.z); g.addColorStop(0, `rgba(255,255,255,${z})`); g.addColorStop(.5, `rgba(255,255,255,${z * .27})`); g.addColorStop(1, 'rgba(255,255,255,0)'); o.fillStyle = g; o.fillRect(0, 0, W, H); }
     const m = (n, d) => ((n % d) + d) % d; for (const [i, j, r, al, f] of pol) { o.globalAlpha = al * (.7 + .3 * Math.sin(t * 1.3 + f)); o.fillStyle = '#fff'; o.beginPath(); o.arc(m(i - c.x * .18 + t * 4, W), m(j - c.y * .18, H), r, 0, 7); o.fill(); } o.globalAlpha = 1;
     capa(() => { piso(-1200, v.ancho, 1); v.fondo(t); }, c);
@@ -152,7 +155,13 @@ globalThis.MN = (() => {
   const video = (v) => { guion = { luces: [[540]], cam: () => ({ x: 0, y: 0, z: 1 }), ancho: 30000, fondo: () => {}, ...v }; };
   function monta() {   // la llama la página: una línea de tiempo que dibuja el cuadro de cada instante
     if (!guion) throw Error('monitos: visuals.ts no llamó a MN.video({ … })');
-    const o = document.getElementById('monitos').getContext('2d'), reloj = { v: 0, get t() { return this.v; }, set t(n) { this.v = n; cuadro(o, n, guion); } };
+    const lienzo = document.getElementById('monitos'); if (E < 1) { lienzo.width = W * E; lienzo.height = H * E; }
+    const o = lienzo.getContext('2d');
+    // al abrir, el estudio recorre el video miles de veces: no se dibuja cada pasada.
+    // Vista previa: el último instante pedido, una vez por cuadro de pantalla. Capturas y video final: el primero al momento y, si piden más en la misma tarea, el último al terminarla (siempre antes de la foto).
+    let espera = false, falta = false; const dibuja = () => cuadro(o, reloj.v, guion);
+    const pide = () => { if (espera) { falta = true; return; } espera = true; if (E < 1) { requestAnimationFrame(() => { espera = false; dibuja(); }); return; } dibuja(); queueMicrotask(() => { espera = false; if (falta) { falta = false; dibuja(); } }); };
+    const reloj = { v: 0, get t() { return this.v; }, set t(n) { this.v = n; pide(); } };
     cuadro(o, 0, guion); document.fonts.load('800 40px MN').then(() => cuadro(o, reloj.v, guion));
     const tl = gsap.timeline({ paused: true }); tl.fromTo(reloj, { t: 0 }, { t: SCENES.duration, duration: SCENES.duration, ease: 'none' }, 0); return tl;
   }

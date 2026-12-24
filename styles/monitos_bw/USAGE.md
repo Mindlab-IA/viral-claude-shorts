@@ -22,7 +22,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 | **Quién es quién** | Un solo detalle por personaje (gorra, cola, chongo, vestido, mochila, bata, bigote, lentes) y siempre el mismo |
 | **Objetos** | De línea blanca, pocos y reconocibles. Máximo 3 o 4 por lugar |
 | **Texto** | Casi cada frase lleva el suyo: un renglón chico y de 1 a 5 palabras grandes, en mayúsculas, en la palabra exacta y con lo que dice la voz. Tamaños: 50 a 58 el grande, 27 a 30 el chico, 24 la etiqueta. En las historias que tocan puede haber menos |
-| **Altura** | Nada muy abajo: título a `y` 430–520 del cuadro y piso cerca de `y` 1200. Lo de abajo queda libre para los botones de las redes; lo importante va arriba, no en etiquetas bajo el piso |
+| **Altura** | Textos arriba y monitos apenas debajo del centro, ni muy arriba ni muy abajo: título a `y` 430–500 del cuadro y piso cerca de `y` 1250. Lo de abajo queda libre para los botones de las redes; lo importante va arriba, no en etiquetas bajo el piso |
 | **Línea punteada** | Lo que falta, lo que no existe todavía o un recuerdo (`MN.conPuntos`) |
 
 ## Cómo se mueve
@@ -71,7 +71,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 - `fondo(t)` se barre cuando viaja la cámara; `actores(t)` siempre queda nítido. Pon en `actores` a quien camina y lo que lleva en la mano.
 - Todo sale de `t`: nada de `Math.random`, relojes ni variables que se acumulen.
 - `monito()` devuelve `manoF`, `manoB` y `cabeza` para ponerle cosas.
-- **Para subirlo todo:** empieza la cámara con `[-1, .5, { y: 70 }]` y pon los títulos con `y` 480–520 (el último dato de `MN.titulo`; si no lo pones, sale en 600, muy abajo para la mayoría de las escenas). Revisa que no choquen con globos, nubes de pensamiento ni relojes.
+- **Para esa altura:** empieza la cámara con `[-1, .5, { y: 20 }]` y pon los títulos con `y` 450–520 (el último dato de `MN.titulo`; si no lo pones, sale en 600, muy abajo). Revisa que no choquen con globos, nubes de pensamiento ni relojes.
 - Los nombres (`PAPÁ`, `TÚ`) van bajo el piso con `MN.nombre`.
 - Lo importante, dentro de x 80–1000 y y 160–1600 del cuadro.
 
@@ -88,7 +88,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 - [ ] Comparé el storyboard con los fotogramas de `referencias/`: tamaño de los monitos, espacio vacío, texto y luz se parecen.
 - [ ] Solo blanco, negro y gris; ningún subtítulo, marcador de colores ni tarjeta de la capa pro.
 - [ ] Los monitos hacen algo en cada frase y se entiende sin leer.
-- [ ] Casi cada frase tiene su texto corto, y texto y monitos van en la parte alta, sin un hueco grande arriba.
+- [ ] Casi cada frase tiene su texto corto, los textos van arriba y los monitos apenas debajo del centro.
 - [ ] Solo cambian de lugar cuando cambia la idea.
 - [ ] El texto se borra antes de cada viaje y nadie aparece de golpe.
 - [ ] Cada personaje conserva su detalle todo el video.
