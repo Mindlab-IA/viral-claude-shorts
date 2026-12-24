@@ -2,7 +2,7 @@
 
 ![ejemplo](../../videos/monitos-demo/storyboard.png)
 
-Monitos blancos y delgados sobre fondo negro que **actúan** lo que dice la voz, en una sola toma continua. Textos cortos arriba y mucho espacio vacío. En `scenes.json`: `"style": "monitos_bw"`.
+Monitos blancos y delgados sobre fondo negro que **actúan** lo que dice la voz, en una sola toma continua o con cortes. Textos cortos arriba y mucho espacio vacío. En `scenes.json`: `"style": "monitos_bw"`.
 
 **Sirve para** historias que tocan (familia, metas, vida diaria), explicaciones sencillas del cuerpo o la mente, y listas de consejos contadas como historia. **No sirve para** mapas detallados, máquinas complejas ni videos llenos de cifras: esos van en 2D, 2.5D o 3D.
 
@@ -26,7 +26,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 | **Línea punteada** | Lo que falta, lo que no existe todavía o un recuerdo (`MN.conPuntos`) |
 
 ## Cómo se mueve
-- **Una sola toma.** Cada lugar está a 1080 de distancia del anterior y la cámara viaja; no hay cortes.
+- **Una sola toma o con cortes: las dos valen.** Lo normal es una sola toma: cada lugar está a 1080 de distancia del anterior y la cámara viaja. Si la historia salta de momento o de lugar, se puede cortar (en `MN.camara`, una parada con duración `.01`). La revisión final acepta las dos y no lo marca como error.
 - **No siempre cambian de lugar.** Se quedan en su sitio mientras la idea sigue, y ahí cambian los textos, las poses y los objetos. Caminan a otro lugar solo cuando cambia la idea o entra alguien nuevo (en 60 a 80 s, unos 4 a 7 lugares). Un video también puede ser casi fijo, si siempre pasa algo.
 - **Cuando sí cambian de lugar, el monito camina y la cámara lo acompaña:** sale unos 0.1 s antes que ella y llega unos 0.15 s después. El viaje dura de 1.3 a 1.5 s y arranca y frena despacio. El texto se borra **antes** de avanzar.
 - La cámara también puede **bajar, subir o acercarse** cuando la idea lo pide (lo que hay bajo el piso, llegar a la cima, un gesto).

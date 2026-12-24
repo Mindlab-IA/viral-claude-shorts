@@ -24,6 +24,7 @@ const previewStatus = (): { port: number } | null => {
 
 const adapter: Adapter = {
   engine: 'HyperFrames (canvas + GSAP)',
+  cutsOptional: true,   // una sola toma o con cortes: las dos valen, la revisión final no lo marca como error
   build(v) {
     if (!fs.existsSync(HF)) throw new Error('monitos_bw uses the tools of flat2d and they are not installed: run `npm install` inside styles/flat2d');
     const E: Plan = JSON.parse(fs.readFileSync(path.join(v, 'scenes.json'), 'utf8')), wf = path.join(v, 'words.json');

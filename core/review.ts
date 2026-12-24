@@ -3,7 +3,8 @@
 //   usage: node core/review.ts videos/<topic>
 //   1. format: 1080x1920, length = the audio's (±0.15 s)
 //   2. loudness: -14 LUFS integrated (±1), true peak <= -1 dBTP
-//   3. cuts: on every scene change the picture really changes (pixel difference well above the usual)
+//   3. cuts: on every scene change the picture really changes (pixel difference well above the usual);
+//      in styles with cutsOptional (one continuous take or cuts, both valid) it only reports how many there are
 //   4. dead stretches: more than 3 s with almost no motion
 //   5. text: cut off by the edge, overlapping or under the phone's interface (if the style can measure it)
 //   -> videos/<topic>/report.md and videos/<topic>/review/sheet.jpg (one frame per second, to look at it at phone size)
@@ -41,7 +42,9 @@ for (const s of E.scenes.slice(1)) {
   const f0 = Math.round(s.t0 * fps), win = d.slice(Math.max(1, f0 - 6), Math.min(n, f0 + 7)), pk = Math.max(...win);
   if (pk < Math.max(4, med * 4)) bad.push(`${s.id} @${s.t0}s (peak ${pk.toFixed(1)})`);
 }
-check('visible scene changes', !bad.length, bad.length ? bad.join('; ') : `${E.scenes.length - 1} changes, all visible`);
+const total = E.scenes.length - 1, seen = total - bad.length;
+if (A.cutsOptional) check('visible scene changes', true, seen ? `${seen} of ${total} with a cut, the rest in one take (both are valid in this style)` : 'one continuous take, no cuts (valid in this style)');
+else check('visible scene changes', !bad.length, bad.length ? bad.join('; ') : `${E.scenes.length - 1} changes, all visible`);
 const still: string[] = []; let q0 = -1;
 for (let f = 1; f <= n; f++) { const st = f < n && d[f] < 0.15; if (st && q0 < 0) q0 = f; if (!st && q0 >= 0) { if ((f - q0) / fps > 3) still.push(`${(q0 / fps).toFixed(1)}–${(f / fps).toFixed(1)} s`); q0 = -1; } }
 check('no dead stretches (> 3 s still)', still.length ? null : true, still.length ? still.join(', ') : 'none');
