@@ -62,3 +62,13 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El tiempo se ve:** la luz baja, sale el año y al volver el lugar ya cambió.
 - **Terminar como empezó, pero más grande:** la toma del inicio regresa y ahora uno son muchos.
 - **Sin personajes también funciona:** los objetos actúan la historia.
+- **Abrir con un detalle enorme:** una sola parte del cuerpo o de un objeto llena la pantalla y actúa la primera frase; no hace falta enseñar al personaje completo.
+- **La historia dentro de un reflejo:** algo pequeño se mueve en un ojo, un vidrio o una pantalla y cuenta la causa sin decirla.
+- **2D con volumen:** dibujo plano con textura, brillo y sombra en metal, vidrio y piel; se ve rico sin ser 3D.
+- **Un objeto conocido es la gráfica:** algo de todos los días se parte en rebanadas de color y cada una aparece con su palabra.
+- **La parte importante crece y sale:** la cámara se acerca a ella, empuja a las demás y al final se despega y brilla mientras el resto se apaga.
+- **Regresar en el tiempo para explicar:** el nivel y la hora vuelven atrás, se ve cómo se gastó y se regresa al presente.
+- **Dos datos que se mueven juntos:** un nivel y una hora cambian al mismo tiempo, y así se entiende la causa.
+- **El fondo cambia con la hora:** azul de noche, claro al amanecer, rojo cuando algo está por acabarse.
+- **Pocos objetos que regresan:** tres o cuatro bien hechos bastan para un minuto si cada vez que vuelven ha cambiado algo.
+- **Cerrar el círculo:** la primera imagen regresa al final y termina la acción que empezó.
