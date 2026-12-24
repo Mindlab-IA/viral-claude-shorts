@@ -5,7 +5,7 @@
 | Estilo | Palabra en la tarjeta y en `FORMATO:` | Dónde se aprende | Ejemplo | Cómo se explica al usuario |
 |---|---|---|---|---|
 | **Videos animados en 2D, 2.5D y 3D** | `2D`, `2.5D` o `3D` | `kit-pro/`, con sus guías y referencias | los de `kit-pro/` | A color, con mucho movimiento y subtítulos. Los agentes escogen el formato D que mejor le quede a cada tema. |
-| **Monitos minimalistas black & white** | `Monitos` | `styles/monitos_bw/USAGE.md` | `videos/monitos-demo/` | Monitos blancos sobre fondo negro que actúan lo que cuenta la voz, casi sin texto. Para historias, reflexiones y explicaciones sencillas. |
+| **Monitos minimalistas black & white** | `Monitos` | `styles/monitos_bw/USAGE.md` | `videos/monitos-demo/` | Monitos blancos sobre fondo negro que actúan lo que cuenta la voz, con textos cortos. Para historias, reflexiones y explicaciones sencillas. |
 
 ## Cómo se elige
 1. **Si el usuario no dice nada, el video va en su estilo de siempre:**
@@ -37,7 +37,7 @@ Se sigue la guía del estilo (columna «Dónde se aprende») y su apartado de ab
 ### `Monitos`
 - **Luna:** historia, explicación o lista con historia; frases tranquilas; para 60 segundos, de 170 a 190 palabras. Un objeto del principio regresa al final. Las ideas se piensan como **acciones** de los monitos, no como datos en pantalla.
 - **Nico:** etiquetas suaves (`[calm]`, `[warm]`, `[thoughtful]`, `[sad]`, `[curious]`). `[pause]` al cerrar cada idea en las historias; casi ninguna en las explicaciones.
-- **Leo:** `"style": "monitos_bw"` y los pasos de su guía. Tiene su propia vista previa (puerto 3006). Los pasos de render, sonido, storyboard y Bruno son los mismos de siempre.
+- **Leo:** `"style": "monitos_bw"` y los pasos de su guía. Texto corto en casi cada frase, texto y monitos en la parte alta, y solo cambian de lugar cuando cambia la idea. Tiene su propia vista previa (puerto 3006). Los pasos de render, sonido, storyboard y Bruno son los mismos de siempre.
 - **Bruno:** revisa con la lista «Antes de entregar» de esa guía. No pide `hud`, etiquetas, subtítulos, latigazos de cámara ni cambio de plano cada 2 o 3 s. Sí revisa los datos, que se entienda, que haya acción en cada frase, el sonido y el cierre.
 - **Sofi:** portada en negro, blanco y grises con un monito grande del propio video; la palabra resaltada va en blanco sobre negro o en una etiqueta blanca, sin amarillo.
 - **Cierre:** el «Envíaselo a…» va como un texto corto con `MN.etiqueta`, no como `cta`.

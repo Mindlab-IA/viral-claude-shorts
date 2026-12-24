@@ -2,7 +2,7 @@
 
 ![ejemplo](../../videos/monitos-demo/storyboard.png)
 
-Monitos blancos y delgados sobre fondo negro que **actúan** lo que dice la voz, en una sola toma continua. Casi sin texto y con mucho espacio vacío. En `scenes.json`: `"style": "monitos_bw"`.
+Monitos blancos y delgados sobre fondo negro que **actúan** lo que dice la voz, en una sola toma continua. Textos cortos arriba y mucho espacio vacío. En `scenes.json`: `"style": "monitos_bw"`.
 
 **Sirve para** historias que tocan (familia, metas, vida diaria), explicaciones sencillas del cuerpo o la mente, y listas de consejos contadas como historia. **No sirve para** mapas detallados, máquinas complejas ni videos llenos de cifras: esos van en 2D, 2.5D o 3D.
 
@@ -21,15 +21,17 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 | **Cara** | Casi siempre sin cara. Ojos o sonrisa solo en el momento emotivo |
 | **Quién es quién** | Un solo detalle por personaje (gorra, cola, chongo, vestido, mochila, bata, bigote, lentes) y siempre el mismo |
 | **Objetos** | De línea blanca, pocos y reconocibles. Máximo 3 o 4 por lugar |
-| **Texto** | De 1 a 5 palabras clave en mayúsculas, chicas: 50 el grande, 27 el renglón de arriba, 24 la etiqueta. En las historias, casi nada |
+| **Texto** | Casi cada frase lleva el suyo: un renglón chico y de 1 a 5 palabras grandes, en mayúsculas, en la palabra exacta y con lo que dice la voz. Tamaños: 50 a 58 el grande, 27 a 30 el chico, 24 la etiqueta. En las historias que tocan puede haber menos |
+| **Altura** | Nada muy abajo: título a `y` 430–520 del cuadro y piso cerca de `y` 1200. Lo de abajo queda libre para los botones de las redes; lo importante va arriba, no en etiquetas bajo el piso |
 | **Línea punteada** | Lo que falta, lo que no existe todavía o un recuerdo (`MN.conPuntos`) |
 
 ## Cómo se mueve
 - **Una sola toma.** Cada lugar está a 1080 de distancia del anterior y la cámara viaja; no hay cortes.
-- **El monito camina al siguiente lugar y la cámara lo acompaña:** sale unos 0.1 s antes que ella y llega unos 0.15 s después. El viaje dura de 1.3 a 1.5 s y arranca y frena despacio. El texto se borra **antes** de avanzar.
+- **No siempre cambian de lugar.** Se quedan en su sitio mientras la idea sigue, y ahí cambian los textos, las poses y los objetos. Caminan a otro lugar solo cuando cambia la idea o entra alguien nuevo (en 60 a 80 s, unos 4 a 7 lugares). Un video también puede ser casi fijo, si siempre pasa algo.
+- **Cuando sí cambian de lugar, el monito camina y la cámara lo acompaña:** sale unos 0.1 s antes que ella y llega unos 0.15 s después. El viaje dura de 1.3 a 1.5 s y arranca y frena despacio. El texto se borra **antes** de avanzar.
 - La cámara también puede **bajar, subir o acercarse** cuando la idea lo pide (lo que hay bajo el piso, llegar a la cima, un gesto).
 - **Los monitos usan las cosas:** se sientan, comen, escriben, cargan, riegan, abrazan. Nunca solo parados mientras habla la voz.
-- **Un cambio cada 2 o 3 segundos,** en la palabra exacta: otra acción, un objeto que aparece, otro lugar. Entre cambio y cambio respiran; nada se congela, pero tampoco brinca.
+- **Un cambio cada 2 o 3 segundos,** en la palabra exacta: otra acción, un texto, un objeto que aparece. Entre cambio y cambio respiran; nada se congela, pero tampoco brinca.
 - De una pose a otra se pasa suave (0.25 a 0.5 s) con `MN.secuencia`.
 
 ## Cómo se cuenta
@@ -44,7 +46,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 ## Pasos
 0. **Mira los fotogramas** de `referencias/` (y los de `equipo/referencias/monitos/` si tu oficina los tiene) para clavar el acabado. Solo el estilo: nada de copiar escenas.
 1. Transcribe y analiza el audio como en cualquier video (`core/transcribe.py`, `core/analyze.ts`).
-2. **`plan.md`:** una tabla frase → acción → lugar → qué se ve. Decide el reparto (con su detalle), los lugares en orden, qué va punteado y qué regresa al final.
+2. **`plan.md`:** una tabla frase → texto → acción → lugar → qué se ve. Decide el reparto (con su detalle), los lugares en orden, qué va punteado y qué regresa al final.
 3. **`scenes.json`:** `"style": "monitos_bw"`, `"fps": 30`, una escena por idea, `keys` en las palabras donde algo pasa, más `mood` y `sfx`. Valida con `node core/scenes.ts videos/<tema>`.
 4. **`visuals.ts`:** copia la forma de `videos/monitos-demo/visuals.ts`. No hay `world.ts` ni `core/world.ts` en este estilo: las piezas ya vienen probadas.
 5. **Revisa** con capturas cada 1 s, por partes: `node core/storyboard.ts videos/<tema> --times 1,2,3,4,…`. Si dos seguidas son iguales, falta acción. Luego el storyboard normal.
@@ -69,6 +71,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 - `fondo(t)` se barre cuando viaja la cámara; `actores(t)` siempre queda nítido. Pon en `actores` a quien camina y lo que lleva en la mano.
 - Todo sale de `t`: nada de `Math.random`, relojes ni variables que se acumulen.
 - `monito()` devuelve `manoF`, `manoB` y `cabeza` para ponerle cosas.
+- **Para subirlo todo:** empieza la cámara con `[-1, .5, { y: 70 }]` y pon los títulos con `y` 480–520 (el último dato de `MN.titulo`; si no lo pones, sale en 600, muy abajo para la mayoría de las escenas). Revisa que no choquen con globos, nubes de pensamiento ni relojes.
 - Los nombres (`PAPÁ`, `TÚ`) van bajo el piso con `MN.nombre`.
 - Lo importante, dentro de x 80–1000 y y 160–1600 del cuadro.
 
@@ -85,6 +88,8 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 - [ ] Comparé el storyboard con los fotogramas de `referencias/`: tamaño de los monitos, espacio vacío, texto y luz se parecen.
 - [ ] Solo blanco, negro y gris; ningún subtítulo, marcador de colores ni tarjeta de la capa pro.
 - [ ] Los monitos hacen algo en cada frase y se entiende sin leer.
+- [ ] Casi cada frase tiene su texto corto, y texto y monitos van en la parte alta, sin un hueco grande arriba.
+- [ ] Solo cambian de lugar cuando cambia la idea.
 - [ ] El texto se borra antes de cada viaje y nadie aparece de golpe.
 - [ ] Cada personaje conserva su detalle todo el video.
 - [ ] Algo del principio regresa al final (si es historia).
