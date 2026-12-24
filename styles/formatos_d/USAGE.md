@@ -41,3 +41,13 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Fantasma de la acción:** una silueta de luz hace antes el movimiento que sigue, para que se entienda qué hacer.
 - **Luz en lo que importa:** solo brilla la parte de la que se habla; flechas y gotas de sudor refuerzan el esfuerzo.
 - **Personaje simple, lugar rico:** un cuerpo sencillo resalta sobre un fondo pintado con profundidad y dos colores que contrastan.
+- **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final.
+- **La misma señal en cada punto:** un objeto con el número entra colgando y anuncia el siguiente, así siempre se sabe en cuál va.
+- **Un mundo por idea con el mismo protagonista:** cambian el lugar, el color, la luz y lo que trae puesto o carga; él se reconoce siempre.
+- **Latigazo con líneas de velocidad:** la cámara gira de golpe hacia lo siguiente y frena justo en la palabra.
+- **Entrar inclinado y enderezarse:** la escena nueva llega torcida y se acomoda, y eso da energía.
+- **Metáforas que se actúan:** escalones para avanzar poco a poco, un muro para lo que asusta, un ring para no rendirse.
+- **Detalle por foto:** una lista rápida sale en fotos clavadas una por una; luego la cámara se aleja, se ven todas juntas y algo les pasa.
+- **Quitar el color para negar:** cuando la voz desmiente algo, la imagen se vuelve gris y se rompe.
+- **Medidor que se llena** con la acción hasta el punto exacto que dice la voz.
+- **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba.
