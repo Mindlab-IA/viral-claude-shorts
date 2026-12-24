@@ -21,16 +21,15 @@ Se lee antes de diseñar cualquier video en estos formatos. La técnica sigue en
 - [ ] Al cambiar de lugar, cambian los colores y la luz.
 - [ ] Puesto junto a los últimos 3 videos, no parece el mismo.
 
-## 4. Looks aprendidos
-Ideas para variar, no recetas: se toma el estilo, **nunca** la historia, las escenas, los personajes, las frases ni la paleta exacta. Se irán sumando más.
+## 4. Datos de animación aprendidos de los ejemplos
+Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cualquier tema** en 2D, 2.5D y 3D. Ningún ejemplo queda ligado a un tema, y su personaje no se usa. Toma los recursos que le sirvan a la historia, mézclalos entre ejemplos e inventa lo demás.
 
-### Caricatura de historia (2D)
-**Para:** historia, datos curiosos y anécdotas con humor, con varios personajes y lugares.
-- **Dibujo:** contorno oscuro y grueso, color plano con una sombra suave, cabeza enorme, cuerpo chico y ojos grandes y expresivos.
-- **Personajes:** muchos y muy distintos; la ropa y el sombrero dicen quién es cada uno y de qué época.
-- **Color:** cada escena tiene el suyo y su propia hora del día.
-- **Fondos:** lugares completos, con detalles; rayos de luz detrás en los momentos fuertes.
-- **Letras:** subtítulo gordito de caricatura, de 2 a 4 palabras, sin caja, con contorno, a tres cuartos de la altura; la palabra que se dice cambia de color.
-- **Datos dentro del dibujo** (una cuenta, un calendario, un letrero) en vez de marcadores encima.
-- **Cambios:** escena nueva cada 3 o 4 segundos; mezcla barrido lateral, corte directo, acercamiento y destello blanco para saltar en el tiempo.
-- **Humor:** caras exageradas y chistes en el fondo. Un objeto se repite y une toda la historia.
+- **Reparto variado:** muchos personajes en un video, cada uno reconocible por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo.
+- **Caras que actúan:** la expresión cambia con cada frase: presumido, furioso, dormido, asustado.
+- **Color por escena:** cada lugar tiene su paleta y su hora del día.
+- **Fondos completos:** lugares con detalles y algo pasando atrás; rayos de luz en los momentos fuertes.
+- **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima.
+- **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color. Es otra opción además del subtítulo de arriba.
+- **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos.
+- **Un objeto que se repite** y une toda la historia.
+- **Humor en el fondo:** detalles chistosos que se descubren al volver a verlo.

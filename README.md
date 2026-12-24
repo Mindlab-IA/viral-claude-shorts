@@ -110,7 +110,7 @@ styles/          flat2d/ — adapter, engine, theme, library, INSTALL.md, USAGE.
                  3d/ — adapter, engine, theme, library (simple pieces), detail (textures, fur, shared set), INSTALL.md, USAGE.md
                  2.5d_cartoon/ — the 3D engine plus src/ (drawn characters, ink, lens blur, grade, painted world), INSTALL.md, USAGE.md
                  monitos_bw/ — adapter, the pieces (monitos.ts), INSTALL.md, USAGE.md; it uses the tools installed in flat2d/
-                 formatos_d/ — guide for 2D, 2.5D and 3D: new characters, free color and looks for every video (in Spanish)
+                 formatos_d/ — guide for 2D, 2.5D and 3D: new characters, free color and animation data for any topic (in Spanish)
                  ESTILOS.md — list of styles for the agents' office (in Spanish)
 videos/<topic>/  audio.wav, plan.md, world.ts, world3d.ts or world-cartoon.ts, world.json, world.png, scenes.json, visuals.ts, visuals3d.ts or visuals-cartoon.ts, storyboard.png, final.mp4, report.md
                  blue-sky/, aviones/, detail-demo/ (simple + textured 3D, no voice), cartoon-demo/ (cartoon, no voice) and monitos-demo/ (monitos_bw, no voice) are the examples; hello/, hello-3d/ and hello-cartoon/ are the setups' test animations (made on your computer)
