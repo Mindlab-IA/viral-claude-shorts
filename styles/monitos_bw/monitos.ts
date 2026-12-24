@@ -14,7 +14,7 @@ globalThis.MN = (() => {
   const L = nuevo(W * E, H * E), x = L.getContext('2d'), P = nuevo(W / 3, H / 3), pc = P.getContext('2d'), Q = nuevo(W / 3, H / 3), qc = Q.getContext('2d'), B = nuevo(W / 4, H / 4), bc = B.getContext('2d');
   // ---- tiempo y curvas
   const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, k) => a + (b - a) * k;
-  const pr = (t, a, d) => cl((t - a) / d), sen = (k) => .5 - .5 * Math.cos(Math.PI * cl(k)), suave = (k) => k * k * k * (k * (6 * k - 15) + 10), sale = (k) => 1 - Math.pow(1 - cl(k), 3);
+  const pr = (t, a, d) => d > 0 ? cl((t - a) / d) : +(t >= a), sen = (k) => .5 - .5 * Math.cos(Math.PI * cl(k)), suave = (k) => k * k * k * (k * (6 * k - 15) + 10), sale = (k) => 1 - Math.pow(1 - cl(k), 3);
   const rebote = (k) => { k = cl(k); const c = 1.9; return k <= 0 ? 0 : 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
   const entre = (t, a, b, d = .35) => Math.min(sen(pr(t, a, d)), 1 - sen(pr(t, b - d, d)));   // 0 → 1 → 0, suave
   const esc = (id) => SCENES.scenes.find((s) => s.id === id);
@@ -89,7 +89,7 @@ globalThis.MN = (() => {
     return { cabeza: c, manoF: mF, manoB: mB, u, p };   // manoF / manoB: para ponerle algo en la mano
   }
   // caminatas: [[desde, hasta, x inicial, x final]…]. Solo entra caminando desde t=0 si el primero empieza en 0.
-  const ruta = (l) => ({ x: (t) => { let v = l[0][2]; for (const [i, f, a, b] of l) if (t >= i) v = mix(a, b, i ? suave(pr(t, i, f - i)) : Math.sin(pr(t, i, f - i) * Math.PI / 2)); return v; }, anda: (t) => Math.max(...l.map(([i, f]) => t < i || t > f + .1 ? 0 : Math.min(i ? sen(pr(t, i, .22)) : 1, 1 - sen(pr(t, f - .2, .3))))) });
+  const ruta = (l) => ({ x: (t) => { let v = l[0][2]; for (const [i, f, a, b] of l) if (t >= i) v = mix(a, b, i ? suave(pr(t, i, f - i)) : Math.sin(pr(t, i, f - i) * Math.PI / 2)); return v; }, anda: (t) => Math.max(...l.map(([i, f]) => f <= i || t < i || t > f + .1 ? 0 : Math.min(i ? sen(pr(t, i, .22)) : 1, 1 - sen(pr(t, f - .2, .3))))) });
   // ---- objetos (blanco y línea; dibujados en su sitio, z = tamaño)
   const obj = {
     mesa: (a, w = 240, h = 100, y = G) => { ln([[a - w / 2 + 16, y - h], [a - w / 2 + 16, y - 4]], 7); ln([[a + w / 2 - 16, y - h], [a + w / 2 - 16, y - 4]], 7); ln([[a - w / 2, y - h], [a + w / 2, y - h]], 10); },
@@ -140,7 +140,7 @@ globalThis.MN = (() => {
   // el resplandor se desenfoca en chico (1/4) y se estira: se ve igual y cuesta mucho menos
   const pega = (o, src, soft) => { bc.clearRect(0, 0, W / 4, H / 4); bc.filter = 'blur(2.75px)'; bc.drawImage(src, 0, 0, W / 4, H / 4); bc.filter = 'none'; o.globalAlpha = .42; o.drawImage(B, 0, 0, W, H); if (soft) o.filter = `blur(${soft * E}px)`; o.globalAlpha = 1; o.drawImage(src, 0, 0, W, H); o.filter = 'none'; };
   function cuadro(o, t, v) {
-    const c = v.cam(t), a = v.cam(t - .02), b = v.cam(t + .02), vx = (b.x - a.x) / .04 * .014, vy = (b.y - a.y) / .04 * .014, vel = Math.hypot(vx, vy);
+    const salto = v.cortes.some((q) => Math.abs(t - q) < .03), c = v.cam(t), a = salto ? c : v.cam(t - .02), b = salto ? c : v.cam(t + .02), vx = (b.x - a.x) / .04 * .014, vy = (b.y - a.y) / .04 * .014, vel = Math.hypot(vx, vy);
     o.setTransform(E, 0, 0, E, 0, 0); o.globalAlpha = 1; o.filter = 'none'; o.fillStyle = '#020202'; o.fillRect(0, 0, W, H);
     for (const [lx, ly = 1060, fz = 1] of v.luces) { const X = 540 + (lx - 540 - c.x) * c.z, Y = 1060 + (ly - 1060 - c.y) * c.z; if (X < -700 || X > W + 700) continue; const z = (.17 + .02 * Math.sin(t * 1.6)) * fz, g = o.createRadialGradient(X, Y, 10, X, Y, 520 * c.z); g.addColorStop(0, `rgba(255,255,255,${z})`); g.addColorStop(.5, `rgba(255,255,255,${z * .27})`); g.addColorStop(1, 'rgba(255,255,255,0)'); o.fillStyle = g; o.fillRect(0, 0, W, H); }
     const m = (n, d) => ((n % d) + d) % d; for (const [i, j, r, al, f] of pol) { o.globalAlpha = al * (.7 + .3 * Math.sin(t * 1.3 + f)); o.fillStyle = '#fff'; o.beginPath(); o.arc(m(i - c.x * .18 + t * 4, W), m(j - c.y * .18, H), r, 0, 7); o.fill(); } o.globalAlpha = 1;
@@ -149,20 +149,27 @@ globalThis.MN = (() => {
     if (v.actores) { capa(() => v.actores(t), c); pega(o, L, 0); }
     const al = Math.min(pr(t, 0, .25), v.funde === false ? 1 : 1 - pr(t, SCENES.duration - .3, .3)); if (al < 1) { o.globalAlpha = 1 - al; o.fillStyle = '#000'; o.fillRect(0, 0, W, H); o.globalAlpha = 1; }
   }
+  // cortes suaves: la escena que se va se desenfoca y se apaga en CORTE segundos encima de la nueva; la luz del centro no se pierde
+  const CORTE = .28; let Z = null;
+  const cuadroConCortes = (o, t, v) => {
+    cuadro(o, t, v); const q = v.cortes.find((c) => t >= c && t < c + CORTE); if (q === undefined) return;
+    if (!Z) { Z = nuevo(W * E, H * E); Z.visto = null; } if (Z.visto !== q) { cuadro(Z.getContext('2d'), q - 1 / 60, v); Z.visto = q; }
+    const p = (t - q) / CORTE; o.save(); o.setTransform(E, 0, 0, E, 0, 0); o.globalAlpha = Math.pow(1 - p, 1.4); o.filter = `blur(${(3 + 17 * p) * E}px)`; o.drawImage(Z, 0, 0, W, H); o.restore();
+  };
   // ---- el video completo: un solo dibujo continuo. visuals.ts lo define una vez con
-  // MN.video({ cam, luces: [[x, y, fuerza]…], fondo(t), actores(t) })   (fondo se barre con la cámara; actores siempre nítidos)
+  // MN.video({ cam, luces: [[x, y, fuerza]…], fondo(t), actores(t), cortes: [segundos] })   (fondo se barre con la cámara; actores siempre nítidos)
   let guion = null;
-  const video = (v) => { guion = { luces: [[540]], cam: () => ({ x: 0, y: 0, z: 1 }), ancho: 30000, fondo: () => {}, ...v }; };
+  const video = (v) => { guion = { luces: [[540]], cam: () => ({ x: 0, y: 0, z: 1 }), ancho: 30000, fondo: () => {}, cortes: [], ...v }; };
   function monta() {   // la llama la página: una línea de tiempo que dibuja el cuadro de cada instante
     if (!guion) throw Error('monitos: visuals.ts no llamó a MN.video({ … })');
     const lienzo = document.getElementById('monitos'); if (E < 1) { lienzo.width = W * E; lienzo.height = H * E; }
     const o = lienzo.getContext('2d');
     // al abrir, el estudio recorre el video miles de veces: no se dibuja cada pasada.
     // Vista previa: el último instante pedido, una vez por cuadro de pantalla. Capturas y video final: el primero al momento y, si piden más en la misma tarea, el último al terminarla (siempre antes de la foto).
-    let espera = false, falta = false; const dibuja = () => cuadro(o, reloj.v, guion);
+    let espera = false, falta = false; const dibuja = () => cuadroConCortes(o, reloj.v, guion);
     const pide = () => { if (espera) { falta = true; return; } espera = true; if (E < 1) { requestAnimationFrame(() => { espera = false; dibuja(); }); return; } dibuja(); queueMicrotask(() => { espera = false; if (falta) { falta = false; dibuja(); } }); };
     const reloj = { v: 0, get t() { return this.v; }, set t(n) { this.v = n; pide(); } };
-    cuadro(o, 0, guion); document.fonts.load('800 40px MN').then(() => cuadro(o, reloj.v, guion));
+    cuadro(o, 0, guion); document.fonts.load('800 40px MN').then(() => { if (Z) Z.visto = null; cuadroConCortes(o, reloj.v, guion); });
     const tl = gsap.timeline({ paused: true }); tl.fromTo(reloj, { t: 0 }, { t: SCENES.duration, duration: SCENES.duration, ease: 'none' }, 0); return tl;
   }
   return { W, H, G, WH, GR, BK, GC, x, k, esc, cl, mix, pr, sen, suave, sale, rebote, entre, alfa, en, conPuntos, ln, circ, rr, poli, curva, crece, txt, titulo, etiqueta, nombre, marcador, pose, mezcla, secuencia, monito, ruta, obj, dice, piensaEn, acerca, cerebro, piso, camara, video, monta };

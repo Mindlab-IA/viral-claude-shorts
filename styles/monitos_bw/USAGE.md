@@ -26,13 +26,21 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 | **Línea punteada** | Lo que falta, lo que no existe todavía o un recuerdo (`MN.conPuntos`) |
 
 ## Cómo se mueve
-- **Una sola toma o con cortes: las dos valen.** Lo normal es una sola toma: cada lugar está a 1080 de distancia del anterior y la cámara viaja. Si la historia salta de momento o de lugar, se puede cortar (en `MN.camara`, una parada con duración `.01`). La revisión final acepta las dos y no lo marca como error.
+- **Una sola toma o con cortes: las dos valen.** Lo normal es una sola toma: cada lugar está a 1080 de distancia del anterior y la cámara viaja. Con cortes, cada idea es una escena propia (ver «Con cortes»). También se pueden mezclar. La revisión final acepta las dos y no lo marca como error.
 - **No siempre cambian de lugar.** Se quedan en su sitio mientras la idea sigue, y ahí cambian los textos, las poses y los objetos. Caminan a otro lugar solo cuando cambia la idea o entra alguien nuevo (en 60 a 80 s, unos 4 a 7 lugares). Un video también puede ser casi fijo, si siempre pasa algo.
 - **Cuando sí cambian de lugar, el monito camina y la cámara lo acompaña:** sale unos 0.1 s antes que ella y llega unos 0.15 s después. El viaje dura de 1.3 a 1.5 s y arranca y frena despacio. El texto se borra **antes** de avanzar.
 - La cámara también puede **bajar, subir o acercarse** cuando la idea lo pide (lo que hay bajo el piso, llegar a la cima, un gesto).
 - **Los monitos usan las cosas:** se sientan, comen, escriben, cargan, riegan, abrazan. Nunca solo parados mientras habla la voz.
 - **Un cambio cada 2 o 3 segundos,** en la palabra exacta: otra acción, un texto, un objeto que aparece. Entre cambio y cambio respiran; nada se congela, pero tampoco brinca.
 - De una pose a otra se pasa suave (0.25 a 0.5 s) con `MN.secuencia`.
+
+## Con cortes
+Sirve para explicaciones con muchas ideas distintas, cuando caminar entre ellas no aporta nada.
+- **El corte es suave, nunca seco:** la escena que se va se desenfoca y se apaga en 0.28 s, y la luz del centro se queda. Pon los segundos en `cortes`: `MN.video({ cam, fondo, actores, cortes: [k('rueda'), k('cofre')] })`.
+- **En ese mismo segundo cambia todo:** la cámara salta con duración 0 (`[k('rueda'), 0, { x: D }]`) y los monitos se dibujan ya en su lugar nuevo (`if (t < k('rueda')) … else …`, o `ruta` con un tramo que empieza y termina en ese segundo). Nadie camina durante el corte.
+- **La escena nueva empieza casi vacía** y se arma pieza por pieza con la voz: monito, título, objeto.
+- **Una escena por idea, de 4 a 9 segundos,** con una sola metáfora grande (una rueda que se repite, un cofre, fichas de dominó, un libro, una credencial).
+- **Que se sienta un solo video:** mismo piso, misma luz, títulos a la misma altura y los mismos personajes, que regresan en varias escenas. El protagonista en blanco; los demás en gris cuando no son lo importante.
 
 ## Cómo se cuenta
 1. **Historia:** un personaje, un problema de la vida y un giro. Un objeto del principio **regresa al final** con otro significado.
@@ -90,6 +98,7 @@ Las reglas de 2D, 2.5D y 3D **no aplican aquí**. Si usas `kit-pro/`, en este es
 - [ ] Los monitos hacen algo en cada frase y se entiende sin leer.
 - [ ] Casi cada frase tiene su texto corto, los textos van arriba y los monitos apenas debajo del centro.
 - [ ] Solo cambian de lugar cuando cambia la idea.
+- [ ] Si tiene cortes: son suaves, caen al empezar la idea y la escena nueva se arma desde casi vacío.
 - [ ] El texto se borra antes de cada viaje y nadie aparece de golpe.
 - [ ] Cada personaje conserva su detalle todo el video.
 - [ ] Algo del principio regresa al final (si es historia).
