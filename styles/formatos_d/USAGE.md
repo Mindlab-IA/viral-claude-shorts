@@ -88,3 +88,14 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Escáner que revela:** un aro de luz recorre el objeto y al pasar enseña qué es.
 - **Un color por lado:** en una comparación cada parte tiene su color desde el principio y lo conserva en todas las escenas.
 - **Volumen con puras líneas:** las cosas se forman con líneas de luz sobre fondo oscuro; es una opción entre muchas, no el 3D de siempre.
+- **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación.
+- **3D de cine:** una sola luz de noche, sombras largas y un color que solo lleva el personaje importante.
+- **La cámara dice quién manda:** desde abajo se ve poderoso, desde muy arriba se ve pequeño o rodeado.
+- **Muchos ángulos del mismo lugar:** un solo escenario se ve distinto en cada toma: al ras del piso, por detrás de alguien, desde arriba y de cerca.
+- **Lo que podría pasar, sin color:** lo imaginado se ve en gris y al volver a la realidad regresa el color.
+- **Multitud que actúa:** decenas o cientos se mueven juntos, rodean, se apartan o se dividen; el grupo también es un personaje.
+- **Del grupo a uno solo:** después de muchos, la cámara se queda con uno, de cerca y en silencio, para que se sienta.
+- **Una línea divide:** una grieta o una reja aparece y separa a los que estaban juntos.
+- **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es.
+- **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero.
+- **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note.
