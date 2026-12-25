@@ -113,3 +113,14 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La luz se queda con uno:** dos focos iluminan a los dos y se apaga el de quien se equivocó.
 - **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro.
 - **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase.
+- **Video que se juega:** un test donde quien mira se da puntos; primero la regla en una frase, luego situaciones cortas y al final qué significa su total.
+- **Pausa para contestar:** tras cada situación el fondo se desenfoca y se oscurece, salen las opciones y un reloj de 3 segundos; el sonido o un gesto cierra la pausa.
+- **Un sentimiento es un personaje:** la emoción del tema se vuelve una criatura con hambre, humor y carácter propio.
+- **La criatura crece con el video:** en cada ronda está más grande, cambia de color y de cara; sin leer nada se nota que la cosa va subiendo.
+- **Acompañante en la esquina:** el personaje se asoma abajo, mira la escena y reacciona mientras otros actúan.
+- **Transición con la forma del personaje:** los dientes, la mano o la silueta del protagonista cierran una escena y abren la siguiente.
+- **Meterse en alguien:** se abre una puertita en el pecho, la cámara entra y ahí está lo que siente.
+- **Etiqueta de quién es quién:** «TÚ» y otra palabra corta sobre cada personaje; así pueden cambiar las personas de una escena a otra y se sigue entendiendo.
+- **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta.
+- **Resultados que se actúan:** cada rango de puntos tiene su color, un nombre corto y una escena chistosa, de lo tranquilo a lo grave; el último se guarda la sorpresa.
+- **Cerrar con cuidado y con tarea:** una frase seria aclara lo que sí está bien y lo que no, y luego se pide comentar el número y mandarlo a alguien.
