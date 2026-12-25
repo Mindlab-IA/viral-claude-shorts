@@ -101,3 +101,15 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es.
 - **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero.
 - **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note.
+- **Empezar por un punto de en medio:** el gancho adelanta un número de la lista sin decir cuál es, y la gente se queda a esperarlo; al llegar, ese punto entra con fiesta.
+- **Un objeto con cara abre el video:** en dos segundos pasa de feliz a asustado y se rompe; se entiende hasta sin sonido.
+- **Número siempre a la vista:** una ficha redonda en la esquina dice en qué punto va y cambia con cada uno.
+- **Cada punto tiene su chiste visual:** un objeto exagerado actúa la frase, con humor, y le pasa algo antes de irse.
+- **Las palabras son cosas:** letras gordas que salen de la boca, tapan, se amontonan y se caen al piso.
+- **La palabra clave es el escenario:** lo que sostiene a los personajes lleva la palabra escrita, y cuando la voz dice que se pierde, se rompe.
+- **Cambio de ropa con un giro:** el personaje gira de lado como una carta y vuelve con otra ropa, sin cortar.
+- **Las estaciones pasan detrás:** los personajes se quedan quietos y cambian árbol, cielo y calendario.
+- **Actuar entre dos:** mientras uno habla, el otro reacciona con cara, brazos y postura; la reacción cuenta la mitad de la historia.
+- **La luz se queda con uno:** dos focos iluminan a los dos y se apaga el de quien se equivocó.
+- **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro.
+- **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase.
