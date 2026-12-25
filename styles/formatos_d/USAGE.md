@@ -5,7 +5,8 @@ Se lee antes de diseñar cualquier video en estos formatos. La técnica sigue en
 ## 1. Cada video se crea desde cero
 - **No abras los videos anteriores** para diseñar uno nuevo, ni copies sus personajes o lugares. Los ejemplos sirven solo para la técnica.
 - **Primero el reparto, en `plan.md`, a partir del guion:** quién es, edad, cuerpo y tamaño, silueta (sombrero, peinado, algo que carga), ropa de su oficio, época o lugar, tono de piel, cara y actitud.
-- **Se distinguen hasta en sombra.** Cambiar solo el pelo o el color de la playera no cuenta como personaje nuevo.
+- **Distintos a los de los videos anteriores.** Cambiar solo el pelo o el color de la playera no cuenta como personaje nuevo.
+- **La variedad es de un video a otro.** Dentro del mismo video los personajes pueden parecerse, y los secundarios o la multitud pueden ir simples, iguales o sin cara para que destaque el principal. Solo cuida que se entienda quién es quién.
 - **Una misma mano de dibujo dentro del video** (contorno, forma de ojos), y otra distinta en el siguiente.
 - Se abre un video anterior solo para corregirlo, para hacer otra versión con su voz, o si el usuario pide que regrese un personaje.
 
@@ -16,7 +17,7 @@ Se lee antes de diseñar cualquier video en estos formatos. La técnica sigue en
 - **Que se lea y se distinga:** el personaje contrasta con su fondo y el subtítulo se lee en todas las escenas.
 
 ## 3. Antes de entregar
-- [ ] Tapando el color, cada personaje se reconoce por su silueta.
+- [ ] Se entiende quién es el personaje principal y quién es quién.
 - [ ] Ninguno es el muñeco de otro video con otro pelo u otra ropa.
 - [ ] Al cambiar de lugar, cambian los colores y la luz.
 - [ ] Puesto junto a los últimos 3 videos, no parece el mismo.
@@ -24,7 +25,7 @@ Se lee antes de diseñar cualquier video en estos formatos. La técnica sigue en
 ## 4. Datos de animación aprendidos de los ejemplos
 Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cualquier tema** en 2D, 2.5D y 3D. Ningún ejemplo queda ligado a un tema, y su personaje no se usa. Toma los recursos que le sirvan a la historia, mézclalos entre ejemplos e inventa lo demás.
 
-- **Reparto variado:** muchos personajes en un video, cada uno reconocible por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo.
+- **Reparto variado (opcional):** si la historia tiene muchos personajes con nombre u oficio, cada uno reconocible por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo.
 - **Caras que actúan:** la expresión cambia con cada frase: presumido, furioso, dormido, asustado.
 - **Color por escena:** cada lugar tiene su paleta y su hora del día.
 - **Fondos completos:** lugares con detalles y algo pasando atrás; rayos de luz en los momentos fuertes.
@@ -96,6 +97,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Multitud que actúa:** decenas o cientos se mueven juntos, rodean, se apartan o se dividen; el grupo también es un personaje.
 - **Del grupo a uno solo:** después de muchos, la cámara se queda con uno, de cerca y en silencio, para que se sienta.
 - **Una línea divide:** una grieta o una reja aparece y separa a los que estaban juntos.
+- **Secundarios simples:** los que no son el principal van sin cara o casi iguales, y así la mirada se va al que importa.
 - **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es.
 - **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero.
 - **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note.
