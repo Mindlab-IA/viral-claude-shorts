@@ -125,7 +125,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color. Es otra opción además del subtítulo de arriba.
 - **Las palabras son cosas:** letras gordas que salen de la boca, tapan, se amontonan y se caen al piso.
 - **La misma señal en cada punto:** un objeto con el número entra colgando y anuncia el siguiente, así siempre se sabe en cuál va.
-- **Número siempre a la vista:** una ficha redonda en la esquina dice en qué punto va y cambia con cada uno.
+- **Número de cada punto:** en una lista, el número entra grande con su punto y se va; no se queda fijo en una esquina.
 - **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta.
 - **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final.
 
