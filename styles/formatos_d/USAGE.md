@@ -91,6 +91,9 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Quieto por fuera, movido por dentro:** si el personaje duerme o espera, se mueven la cámara, las marcas, la luz y el reloj, para que la escena no se sienta parada.
 - **Un gesto chiquito es el momento fuerte:** todo se queda quieto y solo se abre un ojo o se mueve una pata; por eso ese gesto se nota y da risa.
 - **Caras de papel doblado:** cuerpos en 3D de caras planas, con ojos, pestañas y boca dibujados encima; se ven sencillos y aun así tienen expresión.
+- **Lo de adentro del cuerpo tiene cara:** un órgano o una sustancia es un personaje sencillo con su color, su nombre abajo y su propio humor; así se entienden palabras difíciles.
+- **El aguafiestas:** cuando algo se acaba, entra un personaje serio con un letrero, se apagan las luces y los demás cambian de cara.
+- **La misma persona, cada vez peor:** se repite la pose en el mismo cuarto y en cada ronda cambian la cara, los hombros y el cansancio; el desgaste se ve sin explicarlo.
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día.
@@ -117,6 +120,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Mancha de calor:** anillos de amarillo a rojo que crecen con el tiempo donde hay presión, dolor o problema, y se borran cuando llega el alivio.
 - **Ver como lo ve el otro:** cuando la voz explica lo que piensa o percibe alguien, todo el lugar cambia a otra paleta; al volver a la realidad regresan los colores.
 - **Amanecer en una toma:** la cámara se queda en la ventana, la luz pasa de azul a dorado en dos segundos y pinta todo el cuarto; sirve de pausa y de cambio de parte.
+- **De la fiesta al silencio:** luces de colores, confeti y movimiento, y de golpe un fondo liso con todo quieto; el contraste marca el cambio de la historia.
 
 ### Metáforas y cosas que actúan
 - **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación.
@@ -149,6 +153,9 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La señal que no llega:** la misma escena se repite con dos personas: en una la alarma brilla y reacciona, en la otra sale gris y no pasa nada.
 - **Tomar la exageración en serio:** los objetos de la escena siguen la idea absurda hasta el final, aparecen uno por uno y nadie los explica.
 - **La señal sale de quien la hace:** aros de luz nacen del cuerpo que ronronea, late o vibra, o llegan de fuera hasta la oreja que los oye; se ve de dónde viene el sonido.
+- **Tema delicado, contado con cosas:** lo íntimo o incómodo se explica con baterías, tanques, gomas de borrar o fiestas; nunca se enseña, y así da risa y se puede compartir.
+- **La queja va subiendo:** el globo de voz crece con cada repetición, de «¡ay!» a «¡AAAY!», junto con el color y el tamaño de quien se queja.
+- **La consecuencia exagerada:** el cansancio termina en yeso, receta y reposo; un trámite serio para algo chistoso.
 
 ### Datos, números y tiempo
 - **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima.
@@ -178,6 +185,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Descartar una por una:** cada causa posible aparece cuando se nombra y se borra; al final no queda ninguna y el problema sale de todos modos.
 - **Dibujar el espacio:** una zona de color con borde punteado enseña una distancia o un hueco que en la vida real no se ve.
 - **El reloj es parte del cuarto:** las horas pasan en un reloj que ya estaba en la escena, no en un cartel encima.
+- **Barra de carga sobre la cabeza:** la energía de alguien se llena como un archivo; en la siguiente ronda arranca casi vacía, y así se ve que cada vez cuesta más.
+- **El estudio dice de dónde viene:** bajo la cifra va en chico cuánto duró, quién lo hizo y el año, solo con datos ya comprobados.
 
 ### Letras y guías en pantalla
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color. Es otra opción además del subtítulo de arriba.
@@ -212,6 +221,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Dejar algo para la próxima vez:** la última frase habla del momento en que a quien mira le va a pasar eso, y se repite el gesto del inicio, ahora con otro significado.
 - **El responsable ni se entera:** un corte corto enseña al culpable muy tranquilo en otro lugar y regresa a quien carga con las consecuencias; hace gracia y dan ganas de mandarlo.
 - **Corto y con remate:** una sola idea en unos 20 segundos: afirmación, porqué y remate; la última palabra cae junto con el efecto más grande y ahí termina.
+- **Lo bueno, después de lo malo:** a la mitad la escena sale a la luz del día y la voz da el lado bueno con un dato; así no queda como regaño.
+- **Para quién es este video:** el final enseña una ventana de enviar con varios nombres inventados y se ilumina uno, mientras la voz describe a ese amigo que todos tienen.
 
 ## 5. Formas de contar
 Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
