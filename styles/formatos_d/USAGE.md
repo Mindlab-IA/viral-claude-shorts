@@ -55,6 +55,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Todo visto desde el techo:** la escena completa se ve desde arriba, como un plano; cualquier cambio de postura o de lugar se entiende de un vistazo.
 - **Cambiar de ángulo para contestar:** desde arriba se ve qué pasa y de lado se ve por qué; el ángulo cambia justo cuando la voz empieza a explicar.
 - **Rodear hasta encontrarse con la mirada:** la cámara gira alrededor de la escena y termina frente a unos ojos grandes que miran directo; ahí se queda un momento.
+- **Objetos que pasan por delante:** algunas monedas, gotas u hojas cruzan enormes cerca de la cámara, por las orillas; dan profundidad en 2D y no tapan la cara.
 
 ### Cambios de escena
 - **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos.
@@ -97,6 +98,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El aguafiestas:** cuando algo se acaba, entra un personaje serio con un letrero, se apagan las luces y los demás cambian de cara.
 - **La misma persona, cada vez peor:** se repite la pose en el mismo cuarto y en cada ronda cambian la cara, los hombros y el cansancio; el desgaste se ve sin explicarlo.
 - **Verse en el espejo:** el personaje sale de espaldas y su reflejo trae algo que él no lleva; sirve para hablar de engaños, dudas o de lo que uno no quiere ver.
+- **El cuerpo del objeto dice cómo va:** la cosa de la que habla el video es el protagonista, y engorda, adelgaza, se arruga o trae un parche según lo que cuenta la voz.
+- **Los problemas tienen dientes:** cada gasto, pendiente o molestia es un objeto conocido con cara y boca, y muerde justo en su palabra.
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día.
@@ -164,6 +167,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Puntos que se conectan:** luces sueltas se unen con líneas hasta formar un dibujo; para hablar de patrones, ideas o de entender algo.
 - **Nudo que se endereza:** una maraña sobre la cabeza se vuelve una línea tranquila mientras la cara pasa de preocupada a contenta.
 - **Dos futuros:** primero se pintan dos cuadros en blanco y luego la pantalla se parte: lluvia y gris de un lado, sol y color del otro, con la misma persona.
+- **Entra un hilito y sale un chorro:** un recipiente con llave arriba y desagüe abajo; el grueso de cada chorro explica el problema en un solo cuadro y sin cifras.
+- **La solución olvidada:** lo que arregla todo ya estaba en la escena, con telaraña; se ilumina cuando la voz habla de ello.
 
 ### Datos, números y tiempo
 - **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima.
@@ -235,6 +240,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Lo bueno, después de lo malo:** a la mitad la escena sale a la luz del día y la voz da el lado bueno con un dato; así no queda como regaño.
 - **Para quién es este video:** el final enseña una ventana de enviar con varios nombres inventados y se ilumina uno, mientras la voz describe a ese amigo que todos tienen.
 - **El inicio, ya transformado:** regresa la primera escena con lo mismo en otro color y el personaje contento; el cambio se ve sin decirlo.
+- **Resolver con un solo gesto:** el personaje usa la solución, todo lo que se perdía se detiene y su cuerpo vuelve a estar como al inicio.
 
 ## 5. Formas de contar
 Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
