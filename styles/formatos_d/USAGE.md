@@ -34,6 +34,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Un objeto con cara abre el video:** en dos segundos pasa de feliz a asustado y se rompe; se entiende hasta sin sonido.
 - **Algo de diario, visto de muy cerca:** abre pegado a una cosa que todos han usado y nadie ha mirado bien, ya en movimiento, mientras la voz pregunta por ella.
 - **Una molestia que todos conocen:** abre con algo que ya hizo enojar a quien mira, enorme y en movimiento, y la pregunta pone en palabras lo que siempre se preguntó.
+- **Una señal que todavía no se entiende:** abre pegado a una marca de color que crece; la cámara se aleja y entonces se ve dónde está y a quién le pasa.
 
 ### Cámara
 - **Una sola toma con mucha vida:** la cámara se acerca para enseñar un detalle, se aleja para revelar que hay más, y sube o baja para mostrar algo que entra.
@@ -49,6 +50,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Acercarse por grados:** primero el lugar, luego el objeto, luego el detalle de milímetros, y de regreso; cada acercamiento contesta una pregunta. De cerca, las superficies llevan textura para que no se vean como una mancha.
 - **Volar sobre la fila hasta que se acaba:** la cámara avanza rápido sobre algo que parece no tener fin y de golpe se vacía; esa sorpresa es la pregunta del video.
 - **Subir para ver el patrón:** de cerca se ve a uno solo; la cámara sube y, desde arriba, se entiende el dibujo que hacen todos juntos.
+- **Todo visto desde el techo:** la escena completa se ve desde arriba, como un plano; cualquier cambio de postura o de lugar se entiende de un vistazo.
+- **Cambiar de ángulo para contestar:** desde arriba se ve qué pasa y de lado se ve por qué; el ángulo cambia justo cuando la voz empieza a explicar.
 
 ### Cambios de escena
 - **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos.
@@ -82,6 +85,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La acción sigue mientras habla la voz:** el personaje repite el movimiento real, con esfuerzo en la cara, al mismo ritmo en que se cuenta; nunca se queda parado esperando.
 - **Una parte actúa por toda la persona:** solo se ve un zapato, una mano o un sombrero, y con su movimiento se entiende que duda, se asusta o se aparta.
 - **El culpable y tú:** quien causó el problema y quien lo sufre tienen cada uno un color fijo; así se les sigue entre muchos parecidos.
+- **Manos que entran a ayudar:** solo entran los brazos por una orilla; la manga y el guante dicen quién es, sin presentar a otro personaje.
+- **Quieto por fuera, movido por dentro:** si el personaje duerme o espera, se mueven la cámara, las marcas, la luz y el reloj, para que la escena no se sienta parada.
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día.
@@ -104,6 +109,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Fondo claro y limpio:** casi blanco, contorno grueso y pocos objetos de color; toda la mirada se va a la explicación. Los objetos se reparten para que no quede media pantalla vacía.
 - **Línea de luz en la zona clave:** un borde rojo se enciende justo donde está el riesgo y solo cuando la voz lo nombra; si al final eso resulta ser una protección, la luz es verde.
 - **El contacto se ilumina:** donde dos cosas se tocan aparece un brillo corto, y así se ve algo que en la vida real apenas se siente.
+- **Textura de papel:** grano suave sobre todo el dibujo, línea oscura gruesa y sombras planas; se siente ilustración de libro.
+- **Mancha de calor:** anillos de amarillo a rojo que crecen con el tiempo donde hay presión, dolor o problema, y se borran cuando llega el alivio.
 
 ### Metáforas y cosas que actúan
 - **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación.
@@ -131,6 +138,9 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Reacción en cadena:** una acción chiquita pasa al siguiente y crece en cada uno; una luz que se enciende en cada turno enseña cómo viaja.
 - **Otro mundo que se mueve igual:** para explicar algo raro se salta a una escena conocida que hace el mismo movimiento, y luego se regresa.
 - **Un chiste para decir «nada»:** cuando la voz dice que no hay nada, pasa rodando algo absurdo y la escena se queda en silencio.
+- **Corte por capas:** una ventana redonda enseña el interior en capas de colores; se queda abierta y ahí mismo se ve cómo se aplastan, cambian de color o se rompen.
+- **La consecuencia en algo vivo:** junto al mecanismo hay algo que lo necesita, como una planta, y se va apagando; nadie tiene que decir que está mal.
+- **La señal que no llega:** la misma escena se repite con dos personas: en una la alarma brilla y reacciona, en la otra sale gris y no pasa nada.
 
 ### Datos, números y tiempo
 - **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima.
@@ -159,6 +169,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El experimento en maqueta:** todo el experimento cabe en la pantalla, visto desde arriba, y corre solo hasta que aparece el resultado.
 - **Descartar una por una:** cada causa posible aparece cuando se nombra y se borra; al final no queda ninguna y el problema sale de todos modos.
 - **Dibujar el espacio:** una zona de color con borde punteado enseña una distancia o un hueco que en la vida real no se ve.
+- **El reloj es parte del cuarto:** las horas pasan en un reloj que ya estaba en la escena, no en un cartel encima.
 
 ### Letras y guías en pantalla
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color. Es otra opción además del subtítulo de arriba.
@@ -168,6 +179,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta.
 - **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final.
 - **Una palabra clave por frase:** subtítulo blanco y grueso de una a tres palabras; solo la más importante sale de otro color y un poco inclinada.
+- **Una palabra a la vez:** solo la palabra que se está diciendo, blanca con contorno y en el mismo lugar; no debe tapar lo que la escena enseña.
 
 ### Que la gente participe
 - **Que participe quien mira:** el video le pide hacer algo real mientras lo ve, y le dice cuándo empezar, seguir y parar.
