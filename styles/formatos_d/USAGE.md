@@ -33,6 +33,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Empezar por un punto de en medio:** el gancho adelanta un número de la lista sin decir cuál es, y la gente se queda a esperarlo; al llegar, ese punto entra con fiesta.
 - **Un objeto con cara abre el video:** en dos segundos pasa de feliz a asustado y se rompe; se entiende hasta sin sonido.
 - **Algo de diario, visto de muy cerca:** abre pegado a una cosa que todos han usado y nadie ha mirado bien, ya en movimiento, mientras la voz pregunta por ella.
+- **Una molestia que todos conocen:** abre con algo que ya hizo enojar a quien mira, enorme y en movimiento, y la pregunta pone en palabras lo que siempre se preguntó.
 
 ### Cámara
 - **Una sola toma con mucha vida:** la cámara se acerca para enseñar un detalle, se aleja para revelar que hay más, y sube o baja para mostrar algo que entra.
@@ -46,6 +47,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Una maqueta completa:** un solo lugar en 3D donde vive toda la historia; la cámara vuela por él, de arriba a la calle y de la calle a un objeto.
 - **El lugar nunca se detiene:** el escenario se mueve solo todo el video (sube, gira, avanza) y da vida aunque nadie actúe ni haya cortes.
 - **Acercarse por grados:** primero el lugar, luego el objeto, luego el detalle de milímetros, y de regreso; cada acercamiento contesta una pregunta. De cerca, las superficies llevan textura para que no se vean como una mancha.
+- **Volar sobre la fila hasta que se acaba:** la cámara avanza rápido sobre algo que parece no tener fin y de golpe se vacía; esa sorpresa es la pregunta del video.
+- **Subir para ver el patrón:** de cerca se ve a uno solo; la cámara sube y, desde arriba, se entiende el dibujo que hacen todos juntos.
 
 ### Cambios de escena
 - **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos.
@@ -58,6 +61,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Cambio de ropa con un giro:** el personaje gira de lado como una carta y vuelve con otra ropa, sin cortar.
 - **Lupa que abre otro mundo:** una lupa se detiene en un detalle, de ella sale un círculo con lo mismo ampliado y ese círculo crece hasta llenar la pantalla.
 - **El lugar se redibuja:** el personaje se queda en su sitio y a su alrededor se borra un lugar y aparece otro, sin cortar.
+- **Mirar al cielo para cambiar de hora:** la cámara sube al cielo, los minutos corren hacia atrás, cambia la luz y al bajar ya es otro momento en el mismo lugar.
 
 ### Personajes y actuación
 - **Reparto variado (opcional):** si la historia tiene muchos personajes con nombre u oficio, cada uno reconocible por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo.
@@ -77,6 +81,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Una seña que lo distingue:** el protagonista lleva algo pequeño de un color que nadie más tiene; así se le encuentra hasta entre cientos iguales.
 - **La acción sigue mientras habla la voz:** el personaje repite el movimiento real, con esfuerzo en la cara, al mismo ritmo en que se cuenta; nunca se queda parado esperando.
 - **Una parte actúa por toda la persona:** solo se ve un zapato, una mano o un sombrero, y con su movimiento se entiende que duda, se asusta o se aparta.
+- **El culpable y tú:** quien causó el problema y quien lo sufre tienen cada uno un color fijo; así se les sigue entre muchos parecidos.
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día.
@@ -123,6 +128,9 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El origen como fantasma:** la silueta de un antepasado, o de la versión anterior, se encima un momento sobre el personaje y hace el mismo gesto.
 - **Quitar la pieza para ver para qué sirve:** la pieza desaparece, se ve lo que pasaría sin ella, y al regresar se entiende su trabajo sin explicarlo.
 - **El mismo caso con otras cosas:** en el mismo lugar y con la misma toma se cambia solo el objeto, para mostrar que la regla vale para varios.
+- **Reacción en cadena:** una acción chiquita pasa al siguiente y crece en cada uno; una luz que se enciende en cada turno enseña cómo viaja.
+- **Otro mundo que se mueve igual:** para explicar algo raro se salta a una escena conocida que hace el mismo movimiento, y luego se regresa.
+- **Un chiste para decir «nada»:** cuando la voz dice que no hay nada, pasa rodando algo absurdo y la escena se queda en silencio.
 
 ### Datos, números y tiempo
 - **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima.
@@ -148,6 +156,9 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Pila conectada al personaje:** una línea punteada une el cuerpo con una pila que baja con cada esfuerzo y no alcanza a llenarse en el descanso.
 - **Dos tubos que se llenan juntos:** arrancan iguales, uno se detiene antes, y un sello dice la diferencia en una palabra.
 - **Medida junto a algo de la mano:** una medida muy chica sale con su número y al lado se acuesta un objeto que todos conocen, a su tamaño real.
+- **El experimento en maqueta:** todo el experimento cabe en la pantalla, visto desde arriba, y corre solo hasta que aparece el resultado.
+- **Descartar una por una:** cada causa posible aparece cuando se nombra y se borra; al final no queda ninguna y el problema sale de todos modos.
+- **Dibujar el espacio:** una zona de color con borde punteado enseña una distancia o un hueco que en la vida real no se ve.
 
 ### Letras y guías en pantalla
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color. Es otra opción además del subtítulo de arriba.
@@ -179,6 +190,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La primera duda, ya resuelta:** al final regresa la escena del inicio, la idea equivocada se tacha en un segundo y se ve completa la respuesta correcta.
 - **La palabra para comentar:** sale en pantalla el comentario ya escrito, recibe su palomita y enseguida se ve lo que gana quien lo escribe.
 - **Dejar algo para la próxima vez:** la última frase habla del momento en que a quien mira le va a pasar eso, y se repite el gesto del inicio, ahora con otro significado.
+- **El responsable ni se entera:** un corte corto enseña al culpable muy tranquilo en otro lugar y regresa a quien carga con las consecuencias; hace gracia y dan ganas de mandarlo.
 
 ## 5. Formas de contar
 Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
