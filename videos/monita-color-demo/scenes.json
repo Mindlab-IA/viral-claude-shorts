@@ -2,98 +2,89 @@
  "style": "flat2d",
  "fps": 30,
  "format": "9:16",
- "duration": 28,
+ "duration": 21,
  "notes": "Ejemplo del estilo monita a color, sin voz",
  "look": {},
  "scenes": [
   {
-   "id": "notas",
+   "id": "sala",
    "type": "object",
    "t0": 0,
-   "t1": 5.2,
-   "mood": "sad",
+   "t1": 5,
+   "mood": "tense",
    "keys": [
     {
-     "id": "pega",
-     "t": 2.34,
+     "id": "globo",
+     "t": 0.4,
      "sfx": "pop"
+    },
+    {
+     "id": "cojin",
+     "t": 2.5,
+     "sfx": "whoosh"
     }
    ]
   },
   {
-   "id": "muro",
+   "id": "monton",
    "type": "object",
-   "t0": 5.2,
+   "t0": 5,
    "t1": 10,
    "mood": "tense",
    "keys": [
     {
-     "id": "semanas",
+     "id": "letrero",
      "t": 5.4,
      "sfx": "pop"
     },
     {
      "id": "cae",
-     "t": 8.16,
+     "t": 8.4,
      "sfx": "whoosh"
     }
    ]
   },
   {
-   "id": "alto",
+   "id": "amigo",
    "type": "object",
    "t0": 10,
-   "t1": 15.4,
-   "mood": "tense",
-   "keys": [
-    {
-     "id": "salta",
-     "t": 11.68,
-     "sfx": "pop"
-    },
-    {
-     "id": "salta2",
-     "t": 12.81,
-     "sfx": "pop"
-    }
-   ]
-  },
-  {
-   "id": "chico",
-   "type": "object",
-   "t0": 15.4,
-   "t1": 20.4,
+   "t1": 15,
    "mood": "energetic",
    "keys": [
     {
      "id": "llega",
-     "t": 15.96,
+     "t": 10.4,
      "sfx": "whoosh"
     },
     {
-     "id": "sube",
-     "t": 18.59,
+     "id": "cuelga",
+     "t": 13.4,
      "sfx": "shimmer"
     }
    ]
   },
   {
-   "id": "cima",
+   "id": "manana",
    "type": "object",
-   "t0": 20.4,
-   "t1": 28,
+   "t0": 15,
+   "t1": 21,
    "mood": "triumphant",
    "keys": [
     {
-     "id": "meta",
-     "t": 24.93,
+     "id": "toma",
+     "t": 16.45,
+     "sfx": "pop"
+    },
+    {
+     "id": "sale",
+     "t": 18.4,
      "sfx": "shimmer"
     }
    ]
   }
  ],
  "music": {
-  "bpm": 104,
-  "key": "G"
+  "bpm": 108,
+  "key": "C"
  }
 }

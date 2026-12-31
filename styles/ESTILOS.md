@@ -6,6 +6,7 @@
 |---|---|---|---|---|
 | **Videos animados en 2D, 2.5D y 3D** | `2D`, `2.5D` o `3D` | `kit-pro/`, con sus guías y referencias, y `styles/formatos_d/USAGE.md` (personajes, color y datos de animación; en eso gana) | los de `kit-pro/` | A color, con mucho movimiento y subtítulos. Los agentes escogen el formato D que mejor le quede a cada tema. |
 | **Monitos minimalistas black & white** | `Monitos` | `styles/monitos_bw/USAGE.md` | `videos/monitos-demo/` | Monitos blancos sobre fondo negro que actúan lo que cuenta la voz, con textos cortos. Para historias, reflexiones y explicaciones sencillas. |
+| **Monita a color** | `Monita a color` | `styles/monita_color/USAGE.md` | `videos/monita-color-demo/` | Una persona blanca, con cara y mucha expresión, que vive en lugares llenos de color y actúa cada frase. Para hábitos, dinero y vida diaria. |
 
 ## Cómo se elige
 1. **Si el usuario no dice nada, el video va en su estilo de siempre:**
@@ -21,10 +22,13 @@
 
 La palabra del estilo se escribe en `FORMATO:` del guion y en la tarjeta, y todos la respetan hasta el final.
 
+## Vertical u horizontal
+El estilo es cómo se ve; la forma es aparte. **Todos los estilos sirven en las dos formas.** Lo normal es vertical (short, 1080 × 1920); horizontal (1920 × 1080, para YouTube normal) solo cuando el usuario lo pide para un video. Las reglas están en `equipo/horizontales.md` de la oficina. Si ese archivo no existe, la oficina es de una versión anterior: que el usuario escriba en Claude «quiero videos horizontales».
+
 ## Los fotogramas de referencia (en todos los estilos)
 Cada estilo guarda fotogramas de sus videos de referencia, y Leo los mira **antes de diseñar**; Bruno los compara con el storyboard.
 - 2D, 2.5D y 3D: `kit-pro/referencias/`. Enseñan a animar cualquier tema; lo aprendido está en `styles/formatos_d/USAGE.md`.
-- Los demás: la carpeta `referencias/` que está junto a su guía, por ejemplo `styles/monitos_bw/referencias/`.
+- Los demás: la carpeta `referencias/` que está junto a su guía, por ejemplo `styles/monitos_bw/referencias/`. Si un estilo no trae esa carpeta (como `Monita a color`), se mira el storyboard de su ejemplo.
 - Los que mande el usuario se guardan en su oficina, en `equipo/referencias/<estilo>/` (un fotograma cada 2 segundos). Son privados: no se suben a ningún lado.
 
 Sirven solo para el estilo (tamaños, colores, texto, luz, ritmo). Los de un estilo no se usan en otro.
@@ -42,4 +46,13 @@ Se sigue la guía del estilo (columna «Dónde se aprende») y su apartado de ab
 - **Bruno:** revisa con la lista «Antes de entregar» de esa guía. No pide `hud`, etiquetas, subtítulos, latigazos de cámara ni cambio de plano cada 2 o 3 s. Sí revisa los datos, que se entienda, que haya acción en cada frase, el sonido y el cierre.
 - **Sofi:** portada en negro, blanco y grises con un monito grande del propio video; la palabra resaltada va en blanco sobre negro o en una etiqueta blanca, sin amarillo.
 - **Cierre:** el «Envíaselo a…» va como un texto corto con `MN.etiqueta`, no como `cta`.
+- **Toño:** al comparar resultados, anota también el estilo.
+
+### `Monita a color`
+- **Luna:** una persona quiere algo, algo le estorba y encuentra cómo resolverlo. Cada frase es una **acción**. El objeto del principio regresa al final, ya resuelto. Frases habladas y directas.
+- **Nico:** etiquetas según la frase, como en 2D (`[curious]`, `[surprised]`, `[warm]`…).
+- **Leo:** `"style": "flat2d"` y los pasos de su guía. Cámara **lejos**: cuerpo entero y el lugar completo a la vista. El texto lo pone `letrero`, una frase corta por escena; sin `title`, `label`, `stat`, `hud` ni subtítulos palabra por palabra. Personaje, peinado, lugares, colores e historia nuevos en cada video.
+- **Bruno:** revisa con la lista «Antes de entregar» de esa guía. No pide subtítulos, `hud` ni acercar la cámara. Sí revisa que se entienda sin sonido, que la cara y el cuerpo cambien en cada frase, que nada tape una cara ni un texto y que el fondo llene las cuatro orillas.
+- **Sofi:** portada a todo color con el personaje del video, grande y con mucha expresión, y el objeto que le estorba.
+- **Cierre:** el «Envíaselo a…» va como `letrero`, no como `cta`.
 - **Toño:** al comparar resultados, anota también el estilo.

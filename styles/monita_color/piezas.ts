@@ -37,10 +37,17 @@ function acabado(t, v = .5, tono = '30,8,50') {
 const sombra = (x, y, a, b = a * .17, o = .35) => { g.save(); g.globalAlpha = o; g.fillStyle = INK; g.fill(el(x, y, a, b)); g.restore(); };
 
 
-// ---------- la monita (chongo, contorno grueso) y su amiga de color
+// ---------- la gente: contorno grueso, cara con expresión. peinado: 'chongo' | 'corto' | 'coletas' | 'largo' | 'rizos'
+const PEINADO = {
+  chongo: (o) => { pinta(el(-8, -112, 40, 36), o.pelo, 8); pinta(D('M-36 -88 Q-6 -74 28 -90'), null, 15, o.liga); },
+  corto: (o) => pinta(D('M-52 -70 Q-46 -118 -16 -98 Q-4 -132 20 -100 Q44 -120 54 -68Z'), o.pelo, 8),
+  coletas: (o) => { for (const s of [-1, 1]) { pinta(el(s * 118, 4 + Math.sin(o.t * 5 + s) * 4, 30, 50, -s * .3), o.pelo, 8); pinta(el(s * 94, -36, 15), o.liga, 6); } },
+  largo: (o) => pinta(D('M-94 -20 Q-122 90 -84 124 Q0 146 84 124 Q122 90 94 -20Z'), o.pelo, 8),
+  rizos: (o) => { for (let i = 0; i < 9; i++) { const a = Math.PI * (1.02 + i * .12); pinta(el(Math.cos(a) * 92, Math.sin(a) * 88, 32), o.pelo, 8); } },
+};
 function brazo(x0, y0, x1, y1, dob, c = '#fff', w = 30) { const mx = (x0 + x1) / 2, my = (y0 + y1) / 2, L = Math.hypot(x1 - x0, y1 - y0) || 1, p = new Path2D(); p.moveTo(x0, y0); p.quadraticCurveTo(mx - (y1 - y0) / L * dob, my + (x1 - x0) / L * dob, x1, y1); pinta(p, null, w + 14); pinta(p, null, w, c); }
 function gente(o) {
-  o = { x: 960, y: 800, s: 1, r: 0, q: 0, t: 0, mira: 0, my: 0, ceja: 0, sube: 0, boca: 'plana', mi: [-70, -150], md: [70, -150], pi: [-32, 0], pd: [32, 0], di: 14, dd: -14, piel: '#fff', piel2: '#dfe3f6', pelo: '#1d1a2b', liga: '#ff6b57', ropa: null, pant: null, inc: 0, sudor: 0, ten: null, banda: null, ...o };
+  o = { x: 960, y: 800, s: 1, r: 0, q: 0, t: 0, mira: 0, my: 0, ceja: 0, sube: 0, boca: 'plana', mi: [-70, -150], md: [70, -150], pi: [-32, 0], pd: [32, 0], di: 14, dd: -14, piel: '#fff', piel2: '#dfe3f6', pelo: '#1d1a2b', liga: '#ff6b57', ropa: null, pant: null, inc: 0, sudor: 0, ten: null, banda: null, peinado: 'chongo', ...o };
   const pp = ((o.t + (o.k || 0)) % 2.7), cerr = pp < .13 ? 1 : 0, C = o.ropa || lin(-60, 0, 70, 0, '#fff', o.piel2), P = o.pant || '#fff', M = o.ropa || '#fff';
   con(o.x, o.y, [o.s * (1 + o.q), o.s * (1 - o.q)], o.r, () => {
     brazo(-24, -160, o.pi[0], o.pi[1] - 16, 6, P, 32); brazo(24, -160, o.pd[0], o.pd[1] - 16, -6, P, 32);
@@ -49,9 +56,9 @@ function gente(o) {
       brazo(-38, -152, o.mi[0], o.mi[1] + 160, o.di, M, 28); pinta(el(o.mi[0], o.mi[1] + 160, 22), o.piel, 7);
       pinta(D('M-46 -160 Q0 -186 46 -160 Q58 -80 56 4 Q0 26 -56 4 Q-58 -80 -46 -160Z'), C, 8); dentro(D('M-46 -160 Q0 -186 46 -160 Q58 -80 56 4 Q0 26 -56 4 Q-58 -80 -46 -160Z'), () => { g.globalAlpha = .16; pinta(D('M18 -190 Q46 -80 6 40 L90 40 L90 -190Z'), '#2b2f6b', 0); pinta(el(0, -168, 70, 22), '#2b2f6b', 0); g.globalAlpha = 1; });
       con(0, -262, 1, -o.inc * .6, () => {
-        pinta(el(-8, -112, 40, 36), o.pelo, 8); pinta(D('M-36 -88 Q-6 -74 28 -90'), null, 15, o.liga);
+        (PEINADO[o.peinado] || PEINADO.chongo)(o);
         pinta(el(0, 0, 94, 90), rad(-24, -26, 130, o.piel, o.piel, o.piel2), 9);
-        dentro(el(0, 0, 90, 86), () => { g.globalAlpha = .13; pinta(D('M40 -100 Q86 0 20 100 L120 100 L120 -100Z'), '#2b2f6b', 0); g.globalAlpha = 1; }); pinta(D('M-92 -8 Q-92 -92 0 -94 Q92 -92 92 -8 Q66 -52 14 -58 Q-54 -56 -92 -8Z'), o.pelo, 6); pinta(D('M-58 -58 Q-30 -80 4 -80 M-22 -134 Q-10 -142 4 -140'), null, 8, 'rgba(255,255,255,.32)'); if (o.banda) { pinta(D('M-91 -22 Q-60 -62 0 -62 Q60 -62 91 -22 L88 0 Q56 -42 0 -42 Q-56 -42 -88 0Z'), o.banda, 6); }
+        dentro(el(0, 0, 90, 86), () => { g.globalAlpha = .13; pinta(D('M40 -100 Q86 0 20 100 L120 100 L120 -100Z'), '#2b2f6b', 0); g.globalAlpha = 1; }); pinta(D('M-92 -8 Q-92 -92 0 -94 Q92 -92 92 -8 Q66 -52 14 -58 Q-54 -56 -92 -8Z'), o.pelo, 6); pinta(D('M-58 -58 Q-30 -80 4 -80'), null, 8, 'rgba(255,255,255,.32)'); if (o.banda) { pinta(D('M-91 -22 Q-60 -62 0 -62 Q60 -62 91 -22 L88 0 Q56 -42 0 -42 Q-56 -42 -88 0Z'), o.banda, 6); }
         const ex = o.mira * 14, ey = o.my * 10; for (const s of [-1, 1]) { con(s * 33 + ex, 2 + ey, 1, 0, () => { if (cerr) pinta(D('M-11 0 Q0 6 11 0'), null, 7); else { pinta(el(0, 0, 14, 19), INK, 0); pinta(el(4, -7, 5.5), '#fff', 0); pinta(el(-4, 7, 3), '#fff', 0); } }); con(s * 34 + ex, -30 + ey - o.sube * 9, 1, s * o.ceja, () => pinta(D('M-17 0 H17'), null, 9)); }
         con(ex, 40 + ey, 1, 0, () => { if (o.boca === 'feliz') { pinta(D('M-30 -8 Q0 -2 30 -8 Q24 28 0 28 Q-24 28 -30 -8Z'), '#7a1530', 7); pinta(D('M-14 20 Q0 8 14 20 Q0 30 -14 20Z'), '#ff7d8c', 0); } else if (o.boca === 'grito') { pinta(el(0, 8, 21, 25), '#5c1026', 7); pinta(el(0, 20, 13, 9), '#ff7d8c', 0); } else pinta(D(o.boca === 'triste' ? 'M-20 10 Q0 -10 20 10' : o.boca === 'sonrisa' ? 'M-24 -2 Q0 20 24 -2' : 'M-16 4 H16'), null, 8); });
         g.globalAlpha = .45; for (const s of [-1, 1]) pinta(el(s * 60 + ex * .5, 28, 14, 9), '#ff9a9a', 0); g.globalAlpha = 1;
@@ -61,8 +68,8 @@ function gente(o) {
     });
   });
 }
-const amiga = (o) => gente({ piel: '#d99a6c', piel2: '#c07d50', pelo: '#5b2a18', liga: '#fff', ropa: '#ffc02e', pant: '#2f6fd6', ...o });
-function nota(x, y, s, r, c, w = 'LUNES') { con(x, y, s, r, () => { g.globalAlpha = .3; caja(-92, -78, 196, 180, '#000'); g.globalAlpha = 1; pinta(D('M-98 -88 H98 V62 L66 92 H-98Z'), c, 7); pinta(D('M98 62 H66 V92Z'), 'rgba(0,0,0,.25)', 5); txt(w, 0, 6, 50, '#14121f'); pinta(rr(-34, -108, 68, 30, 4), 'rgba(255,255,255,.75)', 0); }); }
+const amiga = (o) => gente({ piel: '#d99a6c', piel2: '#c07d50', pelo: '#5b2a18', liga: '#fff', peinado: 'largo', ropa: '#ffc02e', pant: '#2f6fd6', ...o });
+function nota(x, y, s, r, c, w = '') { con(x, y, s, r, () => { g.globalAlpha = .3; caja(-92, -78, 196, 180, '#000'); g.globalAlpha = 1; pinta(D('M-98 -88 H98 V62 L66 92 H-98Z'), c, 7); pinta(D('M98 62 H66 V92Z'), 'rgba(0,0,0,.25)', 5); txt(w, 0, 6, 50, '#14121f'); pinta(rr(-34, -108, 68, 30, 4), 'rgba(255,255,255,.75)', 0); }); }
 function letrero(t, a, b, ...p) { // p: [palabra, resaltada]
   const k = reb(pr(t, a, .3)) * (1 - pr(t, b - .14, .14)); if (k <= 0) return; g.save(); g.setTransform(ESC, 0, 0, ESC, 0, 0); g.translate(FW / 2, TY); g.scale(.8 + .2 * k, .8 + .2 * k); g.globalAlpha = Math.min(1, k);
   g.font = '900 66px Montserrat, "Arial Black", sans-serif'; const W = p.map((q) => g.measureText(q[0]).width), T = W.reduce((m, n) => m + n, 0) + 20 * (p.length - 1); let x = -T / 2;
@@ -71,8 +78,6 @@ function letrero(t, a, b, ...p) { // p: [palabra, resaltada]
 }
 
 function globo(x, y, w, h, k, px, py, ...l) { if (k <= 0) return; con(x, y, Math.max(.01, k), 0, () => { g.globalAlpha = .22; pinta(rr(-w / 2 + 8, -h / 2 + 14, w, h, 46), '#000', 0); g.globalAlpha = 1; const c = D(`M${-w / 2 + 46} ${-h / 2} H${w / 2 - 46} Q${w / 2} ${-h / 2} ${w / 2} ${-h / 2 + 46} V${h / 2 - 46} Q${w / 2} ${h / 2} ${w / 2 - 46} ${h / 2} H${px + 34} L${px} ${py} L${px - 26} ${h / 2} H${-w / 2 + 46} Q${-w / 2} ${h / 2} ${-w / 2} ${h / 2 - 46} V${-h / 2 + 46} Q${-w / 2} ${-h / 2} ${-w / 2 + 46} ${-h / 2}Z`); pinta(c, '#fff', 9); l.forEach((q, i) => txt(q[0], 0, (i - (l.length - 1) / 2) * q[1] * 1.12, q[1], q[2] || '#14121f')); }); }
-function pesa(x, y, s, r = 0, c = '#ff5a6a') { con(x, y, s, r, () => { pinta(rr(-60, -11, 120, 22, 8), '#cfd6ea', 8); for (const q of [-1, 1]) { pinta(rr(q * 62 - 17, -44, 34, 88, 10), c, 8); pinta(rr(q * 92 - 12, -30, 24, 60, 8), c, 8); g.globalAlpha = .5; pinta(rr(q * 62 - 10, -36, 8, 50, 4), '#fff', 0); g.globalAlpha = 1; } }); }
-function tenisSolos(x, y, s, t) { con(x, y, s, 0, () => { sombra(20, 12, 110); for (const [a, b] of [[-26, -8], [34, 6]]) con(a, b, 1.35, 0, () => { pinta(D('M-24 4 Q-28 -34 -6 -34 Q12 -30 20 -20 Q46 -16 48 4Z'), '#ff5a6a', 6); pinta(rr(-28, -2, 80, 12, 6), '#fff', 5); pinta(D('M4 -24 L16 -16 M-2 -16 L10 -8'), null, 4, '#fff'); }); g.globalAlpha = .9; pinta(D('M-70 -52 L-6 -10 M-70 -52 L-50 10 M-70 -52 L20 -46 M-48 -38 Q-40 -20 -58 -12 M-26 -30 Q-18 0 -54 0'), null, 3.5, '#fff'); con(66, -66 + Math.sin(t * 2.4) * 10, 1, 0, () => { pinta(D('M0 0 V-90'), null, 3, '#fff'); pinta(el(0, 8, 13, 12), '#4a3a70', 5); g.fillStyle = '#fff'; g.fill(el(-4, 6, 3)); g.fill(el(5, 6, 3)); }); g.globalAlpha = 1; }); }
 
 // ---------- lugares y objetos de ejemplo: cámbialos en cada video
 const PAP = ['#ffe45c', '#ff9ec0', '#8df0c0', '#8fd3ff', '#ffb65c'];
