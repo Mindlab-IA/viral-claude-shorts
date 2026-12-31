@@ -1,0 +1,99 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "duration": 28,
+ "notes": "Ejemplo del estilo monita a color, sin voz",
+ "look": {},
+ "scenes": [
+  {
+   "id": "notas",
+   "type": "object",
+   "t0": 0,
+   "t1": 5.2,
+   "mood": "sad",
+   "keys": [
+    {
+     "id": "pega",
+     "t": 2.34,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "id": "muro",
+   "type": "object",
+   "t0": 5.2,
+   "t1": 10,
+   "mood": "tense",
+   "keys": [
+    {
+     "id": "semanas",
+     "t": 5.4,
+     "sfx": "pop"
+    },
+    {
+     "id": "cae",
+     "t": 8.16,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "id": "alto",
+   "type": "object",
+   "t0": 10,
+   "t1": 15.4,
+   "mood": "tense",
+   "keys": [
+    {
+     "id": "salta",
+     "t": 11.68,
+     "sfx": "pop"
+    },
+    {
+     "id": "salta2",
+     "t": 12.81,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "id": "chico",
+   "type": "object",
+   "t0": 15.4,
+   "t1": 20.4,
+   "mood": "energetic",
+   "keys": [
+    {
+     "id": "llega",
+     "t": 15.96,
+     "sfx": "whoosh"
+    },
+    {
+     "id": "sube",
+     "t": 18.59,
+     "sfx": "shimmer"
+    }
+   ]
+  },
+  {
+   "id": "cima",
+   "type": "object",
+   "t0": 20.4,
+   "t1": 28,
+   "mood": "triumphant",
+   "keys": [
+    {
+     "id": "meta",
+     "t": 24.93,
+     "sfx": "shimmer"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "bpm": 104,
+  "key": "G"
+ }
+}
